@@ -45,7 +45,7 @@ export type SiteImage = { url: StaticImageData; alt: string };
 export const images: Record<string, SiteImage> = {
   hero: {
     url: heroImage,
-    alt: "Licensed plumber providing residential and commercial plumbing service in Tupelo, MS",
+    alt: "plumber providing residential and commercial plumbing service in Tupelo, MS",
   },
   "emergency-plumbing-tupelo-ms": {
     url: emergencyPlumbing,

@@ -8,7 +8,7 @@ import { aboutPageSchema, breadcrumbSchema, socialMeta } from "@/lib/schema";
 import { images } from "@/lib/data/images";
 
 // Deliberately brand-led, with no "plumber in Tupelo" phrasing, so this page does not compete with the homepage.
-const pageTitle = "About Us | Tupelo Plumber";
+const pageTitle = "About Tupelo Plumber | Who We Are & How We Work";
 const description =
   "Learn how Tupelo Plumber works, what we cover, and how to request service or confirm coverage at your address.";
 

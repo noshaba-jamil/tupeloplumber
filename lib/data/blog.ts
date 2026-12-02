@@ -1,4 +1,5 @@
 import { BlogPost } from "@/lib/types";
+import { newPosts, withDate } from "./blog-new";
 
 // Each post's publishDate should be the real date it was authored — not a shared/backdated value.
 // Replace the placeholder dates below with the actual dates these were written.
@@ -235,3 +236,7 @@ export const blogPosts: BlogPost[] = [
     relatedServiceSlugs: ["sewer-camera-inspection-tupelo-ms", "sewer-line-repair-tupelo-ms", "hydro-jetting-tupelo-ms"],
   },
 ];
+
+// All 18 new guides in one release, stamped with the day they go live.
+// This line must stay BELOW the blogPosts array above, because it adds to that array.
+blogPosts.unshift(...withDate(newPosts, "2026-11-29"));

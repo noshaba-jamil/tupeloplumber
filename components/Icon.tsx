@@ -84,7 +84,7 @@ export function Icon({ name, className = "h-6 w-6" }: { name: string; className?
 }
 
 // Maps a service cluster to a representative icon — used in place of photography
-// until real, licensed business photos are available.
+// until real,  business photos are available.
 export function clusterIcon(cluster: string): string {
   switch (cluster) {
     case "Core Plumbing":

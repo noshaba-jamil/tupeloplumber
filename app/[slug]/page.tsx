@@ -4,6 +4,7 @@ import { Hero, CTABand } from "@/components/Common";
 import { ContentBlocks, FAQAccordion, Breadcrumbs, ServiceCard, AreaCard } from "@/components/Content";
 import { services } from "@/lib/data/services";
 import { locations } from "@/lib/data/locations";
+import { blogPosts } from "@/lib/data/blog";
 import { SITE } from "@/lib/site";
 import { servicePageSchema, faqPageSchema, breadcrumbSchema, locationWebPageSchema, socialMeta } from "@/lib/schema";
 import { images } from "@/lib/data/images";
@@ -49,6 +50,8 @@ export default function DynamicPage({ params }: { params: { slug: string } }) {
 function ServicePageView({ slug }: { slug: string }) {
   const service = services.find((s) => s.slug === slug)!;
   const related = services.filter((s) => service.relatedServiceSlugs.includes(s.slug));
+  // Guides that support this service (set through each guide's relatedServiceSlugs).
+  const guides = blogPosts.filter((p) => p.relatedServiceSlugs.includes(service.slug)).slice(0, 4);
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
@@ -88,6 +91,21 @@ function ServicePageView({ slug }: { slug: string }) {
                   <ServiceCard key={r.slug} service={r} />
                 ))}
               </div>
+            </div>
+          )}
+
+          {guides.length > 0 && (
+            <div className="mt-6 rounded-xl border border-black/10 bg-white p-5">
+              <h3 className="mb-3 font-display font-bold text-navy">Helpful Guides</h3>
+              <ul className="space-y-2 text-sm">
+                {guides.map((g) => (
+                  <li key={g.slug}>
+                    <a href={`/blog/${g.slug}`} className="font-medium text-brand hover:underline">
+                      {g.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
         </aside>

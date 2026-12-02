@@ -2,10 +2,32 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { ContentBlock, FAQItem, ServicePage } from "@/lib/types";
 import { LocationPage } from "@/lib/types";
 import { images } from "@/lib/data/images";
 import { Icon, clusterIcon } from "@/components/Icon";
+
+// Turns [label](/internal-path) into a real link, so guides and pages can link to each other
+// inside the text. Only internal paths (starting with "/") are converted; everything else stays plain text.
+function renderInline(text: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  const pattern = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  let last = 0;
+  let key = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    parts.push(
+      <Link key={`inline-${key++}`} href={match[2]} className="font-medium text-brand underline">
+        {match[1]}
+      </Link>,
+    );
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
 
 export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
   return (
@@ -21,7 +43,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
         if (block.type === "p") {
           return (
             <p key={i} className="mb-4 leading-relaxed text-ink/90">
-              {block.text}
+              {renderInline(block.text)}
             </p>
           );
         }
@@ -29,7 +51,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
           return (
             <ul key={i} className="mb-4 list-disc space-y-2 pl-5 text-ink/90">
               {block.items.map((item, j) => (
-                <li key={j}>{item}</li>
+                <li key={j}>{renderInline(item)}</li>
               ))}
             </ul>
           );
