@@ -23,7 +23,7 @@ export default function ContactForm({
     email: "",
     service: "",
     area: "",
-    urgency: "emergency",
+    urgency: "",
     message: "",
   });
 
@@ -71,7 +71,7 @@ export default function ContactForm({
         email: "",
         service: "",
         area: "",
-        urgency: "emergency",
+        urgency: "",
         message: "",
       });
 
@@ -296,6 +296,7 @@ export default function ContactForm({
           onChange={handleChange}
           className="w-full rounded-lg border border-black/15 px-3 py-2"
         >
+          <option value="">Please choose</option>
           <option value="emergency">🚨 Emergency — Need Help Now</option>
           <option value="24h">Within 24 Hours</option>
           <option value="scheduled">Scheduling / General Request</option>

@@ -28,6 +28,17 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  // Send the public Vercel copy of the site to the real domain.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "tupeloplumber.vercel.app" }],
+        destination: "https://www.plumberstupeloms.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

@@ -163,10 +163,16 @@ export default function HomePage() {
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <a
-              href={`/${emergency.slug}`}
+              href={`tel:${SITE.phoneTel}`}
               className="rounded-full bg-red-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-red-700"
             >
-              Call the Emergency Line →
+              Call the Emergency Line: {SITE.phoneDisplay}
+            </a>
+            <a
+              href={`/${emergency.slug}`}
+              className="text-sm font-semibold text-red-900 underline"
+            >
+              Emergency Plumbing in Tupelo →
             </a>
             <a
               href="/plumbing-repair-tupelo-ms"

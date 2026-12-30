@@ -215,6 +215,8 @@ export function blogPostingSchema(post: BlogPost) {
 // non-duplicated social metadata without hand-repeating it per file.
 export function socialMeta(title: string, description: string, path: string) {
   const url = `${SITE.url}${path}`;
+  // Default share image, served from app/opengraph-image.png.
+  const image = { url: "/opengraph-image.png", width: 1734, height: 907, alt: SITE.name };
   return {
     openGraph: {
       title,
@@ -223,11 +225,13 @@ export function socialMeta(title: string, description: string, path: string) {
       siteName: SITE.name,
       locale: "en_US",
       type: "website" as const,
+      images: [image],
     },
     twitter: {
       card: "summary_large_image" as const,
       title,
       description,
+      images: [image],
     },
   };
 }
