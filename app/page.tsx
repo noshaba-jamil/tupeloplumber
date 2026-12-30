@@ -9,6 +9,8 @@ import {
   LocationMap,
   FromTheBlog,
 } from "@/components/HomeSections";
+import { PriceGuide } from "@/components/PriceGuide";
+import { BeforeYouCall } from "@/components/BeforeYouCall";
 import { services } from "@/lib/data/services";
 import { locations } from "@/lib/data/locations";
 import { SITE } from "@/lib/site";
@@ -17,8 +19,7 @@ import { images } from "@/lib/data/images";
 import { Reveal } from "@/components/Reveal";
 
 const homeTitle = "Plumber in Tupelo, MS | Local Plumbing Services";
-const homeDescription =
-  "Plumbing services in Tupelo, MS — emergency repairs, drain cleaning, water heaters, and more. Serving Tupelo and nearby communities. Request service today.";
+const homeDescription = `Plumber in Tupelo, MS: emergency repairs, drain cleaning, water heaters, leaks and sewer lines. See typical local prices, then call ${SITE.phoneDisplay}.`;
 
 export const metadata: Metadata = {
   title: { absolute: homeTitle },
@@ -42,26 +43,39 @@ export default function HomePage() {
     (s) => s.slug === "emergency-plumbing-tupelo-ms",
   )!;
 
+  // Each answer opens with a direct 40-60 word reply (used for the page and the FAQ schema).
   const homeFaqs = [
     {
       q: "What plumbing services are available in Tupelo, MS?",
-      a: "Everything from everyday repairs and emergency plumbing to drain and sewer services, water heaters, leak detection, repiping, and more. See the full service list below, or visit a specific service page for details.",
+      a: "Tupelo Plumber connects you with local plumbers for emergency plumbing, drain cleaning, hydro jetting, sewer line repair, water heater repair and installation, leak detection, repiping, water lines, fixtures, gas lines, filtration, and sump pumps for homes and businesses in Tupelo and nearby Lee County towns.",
+    },
+    {
+      q: "How much does a plumber cost in Tupelo, MS?",
+      a: "Typical Tupelo-area ranges: drain cleaning $100–$300, water heater repair $100–$450, tank water heater replacement $800–$2,700, leak detection and minor leak repair $150–$500, and localized sewer line repair $1,000–$5,500. These are estimates, not quotes. Home age, access, and parts change the final price, so ask the plumber for a price before you approve any work.",
     },
     {
       q: "When should I call an emergency plumber?",
-      a: "For active leaks, burst pipes, sewage backups, or a complete loss of water. See Emergency Plumbing for what to do while help is on the way.",
+      a: "Call right away for a burst pipe, a leak you can't stop, sewage backing up into drains, or a complete loss of water. Shut off the main water valve first to limit damage. If you smell gas, leave the home and call 911 or the gas utility before calling a plumber.",
     },
     {
-      q: "Do you serve residential and commercial customers?",
-      a: "Yes. Tupelo Plumber handles plumbing for both homes and businesses, from everyday repairs, drains and water heaters to emergency calls. See Residential Plumbing and Commercial Plumbing for what each covers.",
+      q: "Is there a call-out fee?",
+      a: `No. There's no call-out fee, so nothing is charged just for someone to come look at the problem. There's also no extra charge for nights, weekends, or holidays. Call ${SITE.phoneDisplay} to get started.`,
+    },
+    {
+      q: "Why is my water cold when it should be hot?",
+      a: "Most often it's a water heater problem: a tripped breaker or pilot light, a failed heating element or thermostat, or a tank full of sediment. A faulty mixing valve can also cause it. Our guide to cold water explains each cause and what to check before you call.",
     },
     {
       q: "What areas near Tupelo do you serve?",
-      a: "Tupelo and surrounding communities including Saltillo, Verona, Shannon, Mooreville, Guntown, Baldwyn, Fulton, Pontotoc, and Nettleton, plus several smaller communities further out.",
+      a: "Tupelo plus Saltillo, Verona, Shannon, Mooreville, Guntown, Baldwyn, Fulton, Pontotoc, Nettleton, and other nearby Lee County communities. Give your street or road name when you call so coverage for your address can be confirmed before anyone is sent.",
     },
     {
-      q: "How do I request service?",
-      a: `Call ${SITE.phoneDisplay} directly, or use the contact form to describe the problem and request a callback.`,
+      q: "How do I request plumbing service?",
+      a: `Call ${SITE.phoneDisplay}. Emergency calls target a ${SITE.emergencyArrivalMinutes}-minute arrival. For routine work, use the request form. Describe what's happening and your address or nearest road. You don't need to know the exact cause.`,
+    },
+    {
+      q: "Can I fix a clog or leak myself, or do I need a plumber?",
+      a: "A plunger or a new washer is fine for simple clogs and drips. Call a plumber when a clog keeps returning, several drains back up together, you see sewage, water pressure drops suddenly, or you suspect a hidden leak. Those usually mean a problem further down the line.",
     },
   ];
 
@@ -76,7 +90,7 @@ export default function HomePage() {
       <Hero
         eyebrow="24/7 Plumbing Services in Tupelo, MS"
         h1="Plumber in Tupelo, MS"
-        subhead="Residential and commercial plumbing services for Tupelo, MS and the surrounding area — from everyday repairs to the kind of problem that needs someone out the same day."
+        subhead="Burst pipe, backed-up drain, or no hot water? We answer every call, day or night, and connect you fast with a local plumber in Tupelo, MS and nearby towns."
         primaryLabel="Request Service"
         image={images.hero}
       />
@@ -94,10 +108,9 @@ export default function HomePage() {
               Who We Serve
             </h3>
             <p className="text-ink/80">
-              Tupelo Plumber provides residential and commercial plumbing
-              service based in Tupelo, MS, covering everyday repairs,
+              Tupelo Plumber connects homes and businesses in and around Tupelo, MS with local plumbers, covering everyday repairs,
               emergencies, and the full range of drain, water heater, and
-              fixture work homes and businesses need over time.
+              fixture work. The plumber who takes your job does the work.
             </p>
           </div>
           <div>
@@ -124,7 +137,7 @@ export default function HomePage() {
           </div>
           <div>
             <h3 className="mb-2 font-display font-bold text-navy">
-              When We're Available
+              When We&rsquo;re Available
             </h3>
             <p className="text-ink/80">
               Emergency plumbing service is available 24/7, including nights,
@@ -165,7 +178,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Common Plumbing Problems — symptom → service diagnostic gateway. Kept short per-item. */}
+      {/* Common Plumbing Problems — symptom → service diagnostic gateway. */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <SectionHeading kicker="Not Sure Where to Start?">
           Common Plumbing Problems in Tupelo Homes
@@ -179,10 +192,7 @@ export default function HomePage() {
             <strong>Drains that clog repeatedly in the same spot</strong>{" "}
             usually mean buildup along the pipe wall, not just a single blockage
             — see{" "}
-            <a
-              href="/drain-cleaning-tupelo-ms"
-              className="text-brand underline"
-            >
+            <a href="/drain-cleaning-tupelo-ms" className="text-brand underline">
               Drain Cleaning
             </a>{" "}
             and{" "}
@@ -202,15 +212,16 @@ export default function HomePage() {
             >
               Water Heater Repair
             </a>
-            . .
+            , or read{" "}
+            <a href="/blog/why-is-my-water-cold" className="text-brand underline">
+              why your water is running cold
+            </a>
+            .
           </li>
           <li>
             <strong>A rising water bill with no obvious cause</strong> often
             points to a hidden leak — see{" "}
-            <a
-              href="/leak-detection-tupelo-ms"
-              className="text-brand underline"
-            >
+            <a href="/leak-detection-tupelo-ms" className="text-brand underline">
               Leak Detection
             </a>
             .
@@ -238,10 +249,7 @@ export default function HomePage() {
           <li>
             <strong>Weak or fluctuating water pressure</strong> can come from
             several different causes — see{" "}
-            <a
-              href="/water-pressure-tupelo-ms"
-              className="text-brand underline"
-            >
+            <a href="/water-pressure-tupelo-ms" className="text-brand underline">
               Low Water Pressure Repair
             </a>
             .
@@ -260,9 +268,11 @@ export default function HomePage() {
         </p>
       </section>
 
+      <PriceGuide />
+
       <WhyChooseUs />
 
-      {/* Plumbing Services — the ONE comprehensive service grid on this page. PlumbingEmergencies and OurWork, which duplicated this list, are removed. */}
+      {/* Plumbing Services — the ONE comprehensive service grid on this page. */}
       <section id="services" className="bg-surface py-16">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading kicker="What We Do">
@@ -287,7 +297,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* How It Works — the ONE process explanation on this page. Includes the "Before You Call" prep items inline instead of as a separate section, since they're closely related and don't need their own heading. */}
+      <BeforeYouCall />
+
+      {/* How It Works — the ONE process explanation on this page. */}
       <section className="mx-auto max-w-6xl px-4 py-16">
         <SectionHeading kicker="How It Works">
           What Happens When You Call
@@ -324,11 +336,15 @@ export default function HomePage() {
           </div>
         </div>
         <p className="mt-6 max-w-2xl text-sm text-ink/80">
-          Curious what a typical service call costs? See the{" "}
+          Curious what common jobs cost? See the{" "}
+          <a href="#prices" className="font-medium text-brand underline">
+            typical prices above
+          </a>
+          , or the{" "}
           <a href="/faq" className="font-medium text-brand underline">
             Costs and Estimates section of the FAQ
-          </a>{" "}
-          for a general price range.
+          </a>
+          .
         </p>
       </section>
 

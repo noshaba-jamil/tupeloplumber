@@ -57,7 +57,7 @@ export default function Footer() {
             <span className="font-display text-lg font-bold text-white">{SITE.name}</span>
           </div>
           <p className="mb-4 text-sm leading-relaxed text-white/60">
-            Residential and commercial plumbing services in Tupelo, MS and the surrounding area.
+            Tupelo Plumber connects you with local plumbers in Tupelo, MS and nearby towns. The plumber who takes your job does the work.
           </p>
           <div className="flex items-center gap-4">
             {SOCIAL_LINKS.map((social) => (
@@ -145,7 +145,10 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-6 text-center text-xs text-white/70">
-        © {new Date().getFullYear()} {SITE.name}. Serving Tupelo, MS and the surrounding area.
+        © {new Date().getFullYear()} {SITE.name}. Serving Tupelo, MS and the surrounding area.{" "}
+        <Link href="/privacy-policy" className="underline hover:text-white">
+          Privacy Policy
+        </Link>
       </div>
     </footer>
   );

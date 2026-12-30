@@ -41,6 +41,11 @@ const values = [
     body: "The same attention to assessment and communication applies whether it's a home or a business.",
   },
   {
+    icon: "shield",
+    title: "30-Day Satisfaction Guarantee",
+    body: "Not happy with the repair? Tell us within 30 days and the plumber will come back to look at it again at no charge.",
+  },
+  {
     icon: "alert",
     title: "24/7 Emergency Availability",
     body: "Emergency plumbing is available around the clock, every day of the week.",
@@ -86,17 +91,15 @@ export default function AboutPage() {
       <Breadcrumbs items={breadcrumbItems} />
       <Hero
         h1={`About ${SITE.name}`}
-        subhead="Local plumbing service for Tupelo, MS and the surrounding area."
+        subhead="Call 24/7. We answer every call and connect you fast with a local plumber in Tupelo, MS and nearby towns."
         primaryLabel="Request Service"
         image={images.about}
       />
 
       <div className="mx-auto max-w-5xl px-4 py-12">
         <p className="mb-4 max-w-prose leading-relaxed text-ink/90">
-          {SITE.name} provides plumbing service for homeowners and businesses in Tupelo, Mississippi, and the
-          surrounding communities — from everyday repairs and water heater problems to drains, leak detection,
-          sewer line issues, and emergency plumbing.
-        </p>
+          {SITE.name} connects homeowners and businesses in Tupelo, Mississippi, and the surrounding communities with local plumbers — from everyday repairs and water heater problems to drains, leak detection,
+          sewer line issues, and emergency plumbing. We take your call or request and pass it to a local plumber, who does the work and sets the price. </p>
         <p className="mb-12 max-w-prose leading-relaxed text-ink/90">
           The approach is straightforward: understand the actual problem, explain the real options, and get the
           appropriate service scheduled. Call {SITE.phoneDisplay} or send a request with your address, and

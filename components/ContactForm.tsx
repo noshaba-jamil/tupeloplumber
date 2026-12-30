@@ -334,7 +334,11 @@ export default function ContactForm({
       </button>
 
       <div className="text-sm text-black/55">
-        ✓ We respect your privacy. No spam, ever.
+        We respect your privacy. We share your details with the local plumber who handles your request. See our{" "}
+        <a href="/privacy-policy" className="underline">
+          Privacy Policy
+        </a>
+        .
       </div>
     </form>
   );

@@ -17,7 +17,7 @@ export function businessSchema() {
     "@id": IDS.business,
     name: SITE.name,
     url: SITE.url,
-    description: "Plumbing services for Tupelo, MS and the surrounding area.",
+    description: "Connects homes and businesses in Tupelo, MS and the surrounding area with local plumbers.",
     telephone: SITE.phoneTel,
     email: SITE.email,
     // Official profiles, so search and AI systems can recognise the business entity.

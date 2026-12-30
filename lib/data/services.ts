@@ -175,12 +175,12 @@ export const services: ServicePage[] = [
       { type: "h2", text: "What Happens When You Call" },
       {
         type: "p",
-        text: `Call ${SITE.phoneDisplay} and describe what's happening — a specific diagnosis isn't needed to get started. Emergency calls target a ${SITE.emergencyArrivalMinutes}-minute arrival, there's no charge just for someone to come look at the problem, and pricing is confirmed before any work begins.`,
+        text: `Call ${SITE.phoneDisplay} and describe what's happening — a specific diagnosis isn't needed to get started. Emergency calls target a ${SITE.emergencyArrivalMinutes}-minute arrival, and there's no charge just for someone to come look at the problem.`,
       },
       { type: "h2", text: "What Affects Emergency Plumbing Cost" },
       {
         type: "p",
-        text: "Emergency and after-hours calls typically cost more than a standard scheduled repair, since they involve immediate response outside normal hours. As a general market reference for the Tupelo area — not a fixed price list — plumbing service calls commonly run $70–170, with the total cost depending on factors like the type of emergency, how accessible the problem is, parts needed, and whether excavation or specialized equipment is involved. The exact cost is always confirmed before work starts.",
+        text: "There's no call-out fee and no extra charge for nights, weekends, or holidays. The cost of the repair itself depends on factors like the type of emergency, how accessible the problem is, parts needed, and whether excavation or specialized equipment is involved. Ask the plumber for a price before you approve any work.",
       },
       { type: "h2", text: "Emergency Plumbing Near Tupelo" },
       {
@@ -223,7 +223,7 @@ export const services: ServicePage[] = [
       },
       {
         q: "Is there a charge just to have someone come look at an emergency?",
-        a: "No — there's no call-out fee, and pricing is confirmed before any work starts.",
+        a: "No — there's no call-out fee, and no extra charge for nights, weekends, or holidays.",
       },
       {
         q: "Do you provide emergency plumbing for businesses?",
@@ -1307,7 +1307,7 @@ relatedServiceSlugs: [
           "Reviewing the symptoms and where water or its effects are showing up",
           "Checking accessible plumbing and fixtures first to rule out the obvious",
           "Narrowing down the suspected leak location based on what's been found so far",
-          "Using appropriate detection methods for the situation to pinpoint the source",
+          "Using detection methods that suit the situation, such as thermal imaging, to help pinpoint the source",
           "Identifying the likely source and the area affected",
           "Recommending the appropriate repair based on what's actually found",
         ],
@@ -2235,7 +2235,7 @@ relatedServiceSlugs: [
       { type: "h2", text: "Water Testing and Treatment Selection" },
       {
         type: "p",
-        text: "Choosing a filtration or treatment system starts with understanding the water problem. Taste, odor, sediment, hardness, and other water-quality concerns can have different causes. Where the cause isn't clear, appropriate water testing can help identify what needs to be treated and prevent choosing a system that doesn't address the actual problem.",
+        text: "Choosing a filtration or treatment system starts with understanding the water problem. Taste, odor, sediment, hardness, and other water-quality concerns can have different causes. Where the cause isn't clear, appropriate water testing can help identify what needs to be treated and prevent choosing a system that doesn't address the actual problem. A free basic water test is available, so ask for one when you call. Testing for a specific contaminant may need a certified lab.",
       },
       { type: "h2", text: "Water Softener vs. Water Filter" },
       {

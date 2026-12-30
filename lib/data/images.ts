@@ -121,7 +121,7 @@ export const images: Record<string, SiteImage> = {
   },
   about: {
     url: aboutImage,
-    alt: "Tupelo Plumber team member performing plumbing work in Tupelo, MS",
+    alt: "Plumber performing plumbing work",
   },
   // add these 4 entries inside the `images` object, anywhere in the list
 "hydro-jetting-tupelo-ms": {

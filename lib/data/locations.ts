@@ -135,7 +135,7 @@ export const locations: LocationPage[] = [
     distanceNote:
       "Shannon is in southern Lee County on US-45, about 10 miles south of Tupelo, within the same north-south corridor.",
     reasoning:
-      "Tupelo Plumber serves Shannon with residential and commercial plumbing, including water line repair, drain cleaning, water heater service, and water filtration. Same-day appointments are available for routine repairs, and emergency plumbing is available 24/7.",
+      "Tupelo Plumber connects Shannon homes and businesses with local plumbers for residential and commercial plumbing, including water line repair, drain cleaning, water heater service, and water filtration. Same-day appointments are available for routine repairs, and emergency plumbing is available 24/7.",
     neighborSlugs: ["plumber-verona-ms", "plumber-okolona-ms"],
     featuredServiceSlugs: [
       "emergency-plumbing-tupelo-ms",
@@ -436,7 +436,7 @@ export const locations: LocationPage[] = [
       },
       {
         type: "p",
-        text: "Tupelo Plumber provides residential and commercial plumbing in Pontotoc, from household repairs to plumbing for local businesses, arranged based on the property's location and the work required.",
+        text: "Tupelo Plumber connects you with local plumbers for residential and commercial plumbing in Pontotoc, from household repairs to plumbing for local businesses, arranged based on the property's location and the work required.",
       },
     ],
     faqs: [

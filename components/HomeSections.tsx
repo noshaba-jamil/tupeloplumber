@@ -17,7 +17,7 @@ export function TrustStats() {
     { icon: "clock", label: "24/7 Emergency Service", detail: "We Answer Every Call" },
     { icon: "alert", label: `${SITE.emergencyArrivalMinutes}-Min Arrival`, detail: "For Emergency Calls" },
     { icon: "shield", label: "$0 Call-Out Fee", detail: "Nothing Charged Just to Show Up" },
-    { icon: "building", label: "Upfront Pricing", detail: "You Know the Cost Before We Start" },
+    { icon: "building", label: "Local Plumbers", detail: "Serving Tupelo & Nearby Towns" },
   ];
   return (
     <section className="bg-accent py-8">
@@ -37,8 +37,12 @@ export function TrustStats() {
 // ---- Why Choose Us: image + checklist split layout, generic defensible claims only ----
 export function WhyChooseUs() {
   const points = [
+    { title: "24/7 Emergency Response", body: "We answer every call, including nights, weekends, and holidays." },
+    { title: "No Call-Out Fee", body: "Nothing is charged just to come look, and there is no extra charge after hours." },
+    { title: "Same-Day Service", body: "Same-day appointments are available for routine repairs." },
+    { title: "30-Day Satisfaction Guarantee", body: "Not happy with the repair? Tell us within 30 days and the plumber will come back to look at it again at no charge." },
     { title: "Clear Diagnosis First", body: "The problem gets identified before deciding on the right fix." },
-    { title: "Local to Tupelo", body: "Serving Tupelo and the surrounding Lee County area." },
+    { title: "Local Plumbers", body: "We connect you with plumbers who cover Tupelo and nearby towns." },
     { title: "Straightforward Recommendations", body: "Repair vs. replace, explained plainly, before any work starts." },
     { title: "Residential & Commercial", body: "The same full range of service for homes and businesses." },
   ];

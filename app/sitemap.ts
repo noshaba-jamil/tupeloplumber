@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // No lastModified on static, service, or location routes: we don't track
   // real per-page edit dates, and a build-time `new Date()` would report every
   // page as changed on every deploy. Omitting the field is the honest signal.
-  const staticRoutes = ["", "/faq", "/contact", "/about", "/communities-we-also-serve", "/blog"].map((path) => ({
+  const staticRoutes = ["", "/faq", "/contact", "/about", "/communities-we-also-serve", "/blog", "/privacy-policy"].map((path) => ({
     url: `${SITE.url}${path}`,
   }));
 
