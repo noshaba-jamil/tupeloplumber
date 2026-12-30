@@ -100,7 +100,7 @@ export function FAQAccordion({ items }: { items: FAQItem[] }) {
 
 // `description` is optional: location pages pass a town-specific version of the
 // service intro so cards don't say "Tupelo" inside a Saltillo/Verona/etc. page.
-export function ServiceCard({ service, description }: { service: ServicePage; description?: string }) {
+export function ServiceCard({ service }: { service: ServicePage }) {
   const img = images[service.slug];
   return (
     <Link
@@ -127,7 +127,7 @@ export function ServiceCard({ service, description }: { service: ServicePage; de
           {service.navLabel}
           <span className="translate-x-0 text-brand transition group-hover:translate-x-1">→</span>
         </h3>
-        <p className="mt-1 text-sm text-muted">{description ?? service.intro}</p>
+        <p className="mt-1 text-sm text-muted">{service.intro}</p>
       </div>
     </Link>
   );

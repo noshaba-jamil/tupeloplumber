@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Hero, CTABand } from "@/components/Common";
@@ -154,15 +155,20 @@ function LocationPageView({ slug }: { slug: string }) {
             <h2 className="mb-3 mt-8 font-display text-xl font-bold text-navy">
               Plumbing Services in {location.name}
             </h2>
-            <div className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {/* Links only: repeating service descriptions here makes the town pages near-duplicates. */}
+            <ul className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {linkedServices.map((s) => (
-                <ServiceCard
-                  key={s.slug}
-                  service={s}
-                  description={s.intro.replace(/Tupelo/g, location.name)}
-                />
+                <li key={s.slug}>
+                  <Link
+                    href={`/${s.slug}`}
+                    className="flex h-full items-center justify-between rounded-lg border border-black/10 bg-white px-4 py-3 font-medium text-navy transition hover:border-brand hover:text-brand"
+                  >
+                    {s.navLabel}
+                    <span aria-hidden="true" className="text-brand">→</span>
+                  </Link>
+                </li>
               ))}
-            </div>
+            </ul>
           </>
         )}
 
