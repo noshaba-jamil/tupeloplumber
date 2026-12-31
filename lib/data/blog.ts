@@ -46,7 +46,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "6. The Unit Has Simply Reached the End of Its Life" },
       {
         type: "p",
-        text: "Storage tank water heaters typically last around 8-12 years. A unit at or past that age failing outright isn't unusual.",
+        text: "Storage tank water heaters usually last 10 to 15 years. A unit at or past that age failing outright isn't unusual.",
       },
       { type: "h2", text: "7. High Demand Outpacing Tank Recovery" },
       {

@@ -163,7 +163,14 @@ function LocationPageView({ slug }: { slug: string }) {
                     href={`/${s.slug}`}
                     className="flex h-full items-center justify-between rounded-lg border border-black/10 bg-white px-4 py-3 font-medium text-navy transition hover:border-brand hover:text-brand"
                   >
-                    {s.navLabel}
+                    {location.serviceNotes?.[s.slug] ? (
+                      <span>
+                        {s.navLabel}
+                        <span className="mt-0.5 block text-sm font-normal text-muted">{location.serviceNotes[s.slug]}</span>
+                      </span>
+                    ) : (
+                      s.navLabel
+                    )}
                     <span aria-hidden="true" className="text-brand">→</span>
                   </Link>
                 </li>
@@ -204,9 +211,12 @@ function LocationPageView({ slug }: { slug: string }) {
             </p>
           </div>
           <div className="rounded-xl border border-black/10 bg-white p-5">
-            <p className="mb-1 font-display font-bold text-navy">2. Get Your Problem Assessed</p>
+            <p className="mb-1 font-display font-bold text-navy">
+              2. Talk It Through With a Local Plumber
+            </p>
             <p className="text-sm text-muted">
-              The issue is assessed before a repair is recommended, and the findings and next steps are explained.
+              We pass your request to a local plumber. The plumber discusses the problem with you, assesses it, and
+              explains the options. Ask about the cost before you approve any work.
             </p>
           </div>
           <div className="rounded-xl border border-black/10 bg-white p-5">

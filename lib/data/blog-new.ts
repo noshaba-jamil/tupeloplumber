@@ -676,7 +676,7 @@ export const wave2: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "To tell how old your water heater is, find the rating label on the tank and look at the serial number. Most manufacturers encode the manufacture date in it, often as a letter for the month and digits for the year, but formats differ by brand. Typical tank water heaters last roughly 8 to 12 years.",
+        text: "To tell how old your water heater is, find the rating label on the tank and look at the serial number. Most manufacturers encode the manufacture date in it, often as a letter for the month and digits for the year, but formats differ by brand. Typical tank water heaters usually last 10 to 15 years.",
       },
       { type: "h2", text: "Where Do I Find the Date?" },
       {
@@ -691,7 +691,7 @@ export const wave2: BlogPost[] = [
       { type: "h2", text: "How Long Does a Water Heater Last?" },
       {
         type: "p",
-        text: "Typical storage tank units last roughly 8 to 12 years, depending on water conditions, maintenance, and usage. Age alone doesn't mean a unit must be replaced, and a newer unit can fail early.",
+        text: "Typical storage tank units usually last 10 to 15 years, depending on water conditions, maintenance, and usage. Age alone doesn't mean a unit must be replaced, and a newer unit can fail early.",
       },
       { type: "h2", text: "What Signs Suggest It's Time to Replace It?" },
       {
@@ -717,7 +717,7 @@ export const wave2: BlogPost[] = [
       },
       {
         q: "How long do water heaters usually last?",
-        a: "Typical storage tank water heaters last roughly 8 to 12 years, though water conditions and maintenance affect that.",
+        a: "Typical storage tank water heaters usually last 10 to 15 years, though water conditions and maintenance affect that.",
       },
       {
         q: "Should I replace my water heater just because it's old?",
@@ -1155,7 +1155,7 @@ export const wave3: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Irrigation systems can let contaminated water flow backward into the drinking water supply, so they typically need a backflow preventer. Whether testing is required, and how often, depends on your water provider and local rules, and many programs call for annual testing. Ask your water provider, then have a qualified tester check the device.",
+        text: "In Mississippi, most home sprinkler systems do not need a yearly backflow test. State law exempts a lawn sprinkler system that was professionally installed on a public water system. The exemption does not cover systems that inject or store lawn chemicals or connect to wastewater. Those are high hazard, and their backflow preventer must be tested at least once a year by a certified tester.",
       },
       { type: "h2", text: "Why Do Irrigation Systems Need Backflow Protection?" },
       {
@@ -1185,7 +1185,13 @@ export const wave3: BlogPost[] = [
       { type: "h2", text: "Who Sets the Testing Requirements?" },
       {
         type: "p",
-        text: "Your water provider and local code. Ask them whether your system needs testing and how often, then see [backflow prevention testing and repair](/backflow-prevention-tupelo-ms). Businesses with irrigation or fire suppression connections are common candidates — see [commercial plumbing](/commercial-plumbing-tupelo-ms). To protect irrigation components in winter, see [how to prevent frozen pipes](/blog/how-to-prevent-frozen-pipes).",
+        text: "State law does. A city, county, or public water system in Mississippi cannot set stricter backflow rules than the state. Your water supplier can still tell you how your connection is classed, so ask if you are not sure, or if you installed the sprinklers yourself. Our [backflow prevention](/backflow-prevention-tupelo-ms) page explains what happens when a device fails. To protect irrigation components in winter, see [how to prevent frozen pipes](/blog/how-to-prevent-frozen-pipes).",
+      },
+      {
+        type: "citation",
+        text: "The sprinkler exemption and yearly test are in",
+        url: "https://codes.findlaw.com/ms/title-41-public-health/ms-code-sect-41-26-14/",
+        source: "Mississippi Code § 41-26-14",
       },
       {
         type: "citation",
@@ -1197,11 +1203,11 @@ export const wave3: BlogPost[] = [
     faqs: [
       {
         q: "Does every sprinkler system need a backflow preventer?",
-        a: "Most irrigation connections to a drinking water supply call for backflow protection, but the specific device and rules depend on your water provider and local code.",
+        a: "Not in Mississippi. A professionally installed system on public water is exempt, unless it injects or stores lawn chemicals or connects to wastewater. A device is still sensible protection if you already have one.",
       },
       {
         q: "How often does a backflow preventer need to be tested?",
-        a: "Many programs require annual testing, but frequency depends on the property, the device, and your water provider.",
+        a: "At least once a year for a high hazard device in Mississippi, such as one on sprinklers that inject lawn chemicals. Ask your water supplier about any other device.",
       },
       {
         q: "What happens if a backflow preventer fails the test?",
@@ -1240,7 +1246,7 @@ export const wave3: BlogPost[] = [
         items: [
           "Test the sump pump before wet weather — see [how to test your sump pump](/blog/how-to-test-your-sump-pump)",
           "Check your water pressure — see [how to check your home's water pressure](/blog/how-to-check-your-home-water-pressure)",
-          "If you have sprinklers, ask your water provider about backflow testing — see [do sprinklers need a backflow test](/blog/do-sprinklers-need-a-backflow-test)",
+          "If your sprinklers inject lawn chemicals, the backflow device needs a yearly test — see [do sprinklers need a backflow test](/blog/do-sprinklers-need-a-backflow-test)",
           "Inspect hoses and outdoor faucets for leaks",
         ],
       },

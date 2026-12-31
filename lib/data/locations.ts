@@ -25,27 +25,59 @@ export const locations: LocationPage[] = [
       "leak-detection-tupelo-ms",
     ],
     localBody: [
-      { type: "h2", text: "Slow Drain in Saltillo? Check Whether It's One or All of Them" },
+      { type: "h2", text: "Slow Drain in Saltillo? Notice Which Fixtures Are Affected" },
       {
         type: "p",
-        text: "Before you call, run water at a sink, a tub, and a toilet in different parts of the house. What happens tells a plumber where to start.",
+        text: "You do not need to run any tests before you call. If a line is already backing up, more water can make it overflow. Just think about what you have seen so far.",
       },
       {
         type: "list",
         items: [
-          "Only one fixture is slow: the clog is usually close to that fixture, and [drain cleaning](/drain-cleaning-tupelo-ms) at that spot is the usual first step.",
-          "The toilet bubbles when the sink or washer drains: air is trapped behind a blockage that more than one fixture shares.",
-          "Water rises in the tub or shower when you flush: the main line is the likely problem. Stop using water, because everything you send down has nowhere to go.",
+          "One sink, tub, or toilet is slow: the clog is usually near that fixture, and [drain cleaning](/drain-cleaning-tupelo-ms) there is the usual first step.",
+          "A toilet bubbles when something else drains: a shared pipe may be partly blocked, or a vent may not be letting air in.",
+          "Several fixtures are slow, or dirty water rises in the tub or shower: the main line may be blocked. Stop using water and call.",
         ],
       },
       {
         type: "p",
-        text: "Also say whether the house is on city sewer or a septic tank. The two can show the same symptoms inside the house but need different work outside it. If the line keeps clogging after it has been cleared, a [sewer camera inspection](/sewer-camera-inspection-tupelo-ms) can show why.",
+        text: "If a line clogs again soon after it has been cleared, a [sewer camera inspection](/sewer-camera-inspection-tupelo-ms) can help show why.",
       },
-      { type: "h2", text: "Many Saltillo Homes Are Reaching Replacement Age for Water Heaters" },
+      { type: "h2", text: "City Sewer or Septic Tank? Tell the Plumber" },
       {
         type: "p",
-        text: "About half of the homes in Saltillo were built in 2000 or later. A house from the early 2000s that still has its first tank water heater has a very old one. Check the date on the label before paying for a repair, and see [how to tell how old your water heater is](/blog/how-to-tell-how-old-your-water-heater-is). If the tank itself is leaking, it needs replacing rather than repairing.",
+        text: "Homes in and around Saltillo can be on either one. Inside the house, a blocked sewer line and a full septic tank can look the same. Outside, they need different work. If you have a tank, mention when it was last pumped and whether the ground near it is wet. The plumber can check the house side and tell you if you also need a septic company.",
+      },
+      { type: "h2", text: "Saltillo Water Supply: What to Check When Pressure Changes" },
+      {
+        type: "p",
+        text: "Saltillo's water system uses three wells and also buys water from the regional supplier. In its 2024 report, the city said it was replacing older water lines with larger ones. Homes outside town may be on a different water association.",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask a neighbor first. If several homes have low pressure, call the supplier named on your water bill and ask about work or a line break.",
+          "If only your home is affected, check that the main shutoff is fully open.",
+          "If it still has not come back, a plumber can check the line from the meter, the pressure regulator if you have one, and the pipes inside.",
+        ],
+      },
+      {
+        type: "citation",
+        text: "Water source and line work:",
+        url: "http://www.saltilloms.org/wp-content/uploads/2025/05/24CCR.pdf",
+        source: "Saltillo Water Works 2024 water quality report",
+      },
+      { type: "h2", text: "Repair or Replace Your Saltillo Water Heater?" },
+      {
+        type: "p",
+        text: "About half of Saltillo's homes were built in 2000 or later, but that does not tell you how old the heater is, because it may have been changed since. The label does. See [how to tell how old your water heater is](/blog/how-to-tell-how-old-your-water-heater-is).",
+      },
+      {
+        type: "list",
+        items: [
+          "Water at the base: find the source first. It may be a connection, a valve, or the relief pipe, which can often be repaired.",
+          "The tank itself is confirmed to be leaking: it generally needs replacing.",
+          "Hot water runs out sooner than it used to: a heating part or sediment may be the cause, so age alone does not decide it.",
+        ],
       },
       {
         type: "citation",
@@ -53,34 +85,27 @@ export const locations: LocationPage[] = [
         url: "https://censusreporter.org/profiles/16000US2864840-saltillo-ms/",
         source: "Saltillo profile at Census Reporter",
       },
-      { type: "h2", text: "Who Supplies Your Water?" },
-      {
-        type: "p",
-        text: "Saltillo's own water system uses three wells and also buys water from the regional supplier. Homes outside town may be served by a different water association. If your pressure drops, look at the name on your water bill and ask that supplier about work in the area first. If neighbors have normal pressure, the cause is probably on your side of the meter.",
-      },
-      {
-        type: "citation",
-        text: "Water source:",
-        url: "http://www.saltilloms.org/wp-content/uploads/2025/05/24CCR.pdf",
-        source: "Saltillo Water Works 2024 water quality report",
-      },
     ],
     faqs: [
       {
         q: "Why does my toilet bubble when the washing machine drains?",
-        a: "The two share a drain line, and something is slowing that line down. Air pushes back up through the toilet as the water tries to get past. Hold off on laundry and have the shared line checked before it backs up.",
+        a: "The two probably share a drain or vent pipe. A partial blockage or a vent problem can push air back through the toilet. It does not always mean the main sewer line is blocked, but hold off on laundry until it has been checked.",
       },
       {
-        q: "Is it worth repairing a 20-year-old water heater?",
-        a: "Usually not if the tank is leaking. A small part, such as a thermostat or heating element, can sometimes be replaced, but at that age it makes sense to compare the repair with the cost of a new unit.",
+        q: "Does an old water heater have to be replaced?",
+        a: "Not because of age alone. Its condition, its performance, and the cost of the repair all matter. If an old unit needs an expensive part, ask for the price of a replacement too.",
       },
       {
         q: "Should I tell the plumber if my Saltillo home has a septic tank?",
-        a: "Yes. Mention it when you call, along with when the tank was last pumped if you know. It helps the plumber decide whether the trouble is in the house plumbing or beyond it.",
+        a: "Yes. Slow drains can have different causes on septic and on city sewer. The plumber can check the plumbing in the house and tell you whether a septic company is needed as well.",
+      },
+      {
+        q: "What should I say when I call about a blocked drain?",
+        a: "Say which fixtures are slow, when it started, whether a toilet bubbles, and whether dirty water has come up anywhere. Mention any drain cleaner you have used.",
       },
       {
         q: "Can I get an emergency plumber in Saltillo at night?",
-        a: "Yes. Emergency calls are taken 24/7, including weekends and holidays. If water is escaping, close the main shutoff valve first, then call.",
+        a: "Yes. Emergency calls are taken 24/7, including weekends and holidays. If clean water is escaping, close the main shutoff. If sewage is backing up, stop using water and keep people away from it.",
       },
       {
         q: "Do you help businesses in Saltillo?",
@@ -98,7 +123,7 @@ export const locations: LocationPage[] = [
       "Plumber in Verona, MS for homeowners, landlords and renters: water line leaks, repiping, drains and water heaters. Same-day & emergency service available.",
     distanceNote: "Verona is in Lee County, just south of Tupelo and about 6 miles from downtown by road.",
     reasoning:
-      "Verona is one of the closest towns to Tupelo. Tupelo Plumber connects homeowners, landlords, tenants, and small businesses here with local plumbers. Same-day appointments are available for routine repairs, and emergency plumbing is available 24/7.",
+      "Wet yard, weak water pressure, or a drain that won't clear? Tupelo Plumber connects Verona homeowners, tenants, landlords, and small businesses with local plumbers who do the work. Same-day appointments are available for routine repairs, and emergency plumbing is available 24/7.",
     neighborSlugs: ["plumber-shannon-ms", "plumber-plantersville-ms", "plumber-nettleton-ms"],
     featuredServiceSlugs: [
       "emergency-plumbing-tupelo-ms",
@@ -108,55 +133,86 @@ export const locations: LocationPage[] = [
       "drain-cleaning-tupelo-ms",
       "commercial-plumbing-tupelo-ms",
     ],
+    serviceNotes: {
+      "emergency-plumbing-tupelo-ms": "Burst pipes, sewage backups, and leaks you can't stop",
+      "water-line-services-tupelo-ms": "The buried pipe from the meter to the building",
+      "repiping-tupelo-ms": "Replacing worn supply pipes inside the walls",
+      "plumbing-repair-tupelo-ms": "Dripping taps, running toilets, and visible leaks",
+      "drain-cleaning-tupelo-ms": "Slow or blocked sinks, tubs, and toilets",
+      "commercial-plumbing-tupelo-ms": "Shops, offices, and multi-unit buildings",
+    },
     localBody: [
       { type: "h2", text: "Renting in Verona? Who Should Call the Plumber" },
       {
         type: "p",
-        text: "Most occupied homes in Verona are rented, so the person who finds the leak is often not the person who approves the repair. Sorting that out early saves time.",
+        text: "Roughly seven in ten occupied homes in Verona are rented. When something leaks in a rental, the tenant, the landlord, and the property manager may each have a part in reporting it, approving the work, and paying for it. Knowing who does what helps avoid delays.",
       },
       {
         type: "list",
         items: [
-          "Tenants: tell your landlord or property manager as soon as you see the problem, in writing if you can, and send a photo. Check your lease or ask before booking work you expect them to pay for.",
-          "Water is escaping right now: shut off the water first, then contact both your landlord and a plumber.",
-          "Landlords: give the plumber the tenant's phone number, say who will unlock the door, and say who approves the cost.",
-          "Shared buildings: mention whether other units have the same problem. That can point to a shared line.",
+          "Tenants: report the problem to your landlord or manager promptly, in writing if you can, with a photo. Get their approval before booking work you expect them to pay for.",
+          "Landlords and managers: give the plumber the tenant's phone number, say who will unlock the door, and say who can approve the cost.",
+          "Shared buildings: mention whether other units have the same problem. It can point to a shared pipe.",
+          "Water is escaping now: shut it off if you can do so safely, then contact both the landlord and a plumber.",
         ],
       },
       {
         type: "citation",
-        text: "Owner and renter figures are survey estimates from the US Census Bureau's 2020–2024 American Community Survey:",
+        text: "Source: US Census Bureau, 2020–2024 American Community Survey. The estimate is 73% renter-occupied, with a margin of error of about 11 points:",
         url: "https://censusreporter.org/profiles/16000US2876560-verona-ms/",
         source: "Verona profile at Census Reporter",
       },
       { type: "h2", text: "Signs of a Water Line Leak in Verona" },
       {
         type: "p",
-        text: "The water line runs underground from the meter to the house, so a leak can go unseen for a while. Look for these signs:",
+        text: "The water line runs underground from the meter to the building, so a leak can go unseen for weeks. These signs are worth checking, although each one can have another cause:",
       },
       {
         type: "list",
         items: [
-          "A soft or wet strip of yard between the meter and the house, even in dry weather",
-          "A water bill that jumps without a change in use",
-          "Weaker flow at every tap, not just one",
-          "Muddy or cloudy water that was not there before",
+          "A strip of yard that stays wet in dry weather. A drain, a sprinkler, or poor drainage can do the same.",
+          "A water bill that jumps without a change in use. A running toilet is another common reason.",
+          "Weaker flow at every tap. The supplier may be working on a main, or a valve may be partly closed.",
+          "Dirt or air in the water. Ask your water supplier whether neighbors have reported it too.",
+        ],
+      },
+      { type: "h2", text: "Water Meter Still Moving With Everything Off?" },
+      {
+        type: "p",
+        text: "Turn off every tap and water-using appliance, make sure no toilet is refilling, and watch the meter for a few minutes. If it still moves, water is being used or lost somewhere after the meter. The test does not show where.",
+      },
+      {
+        type: "p",
+        text: "In a duplex or apartment, first find out whether one meter serves more than one unit, because a neighbor's shower would move it too. Our guide to [checking for a hidden water leak](/blog/how-to-check-for-a-hidden-water-leak) has the full test.",
+      },
+      { type: "h2", text: "What a Plumber Looks for Before Recommending a Repair" },
+      {
+        type: "list",
+        items: [
+          "Which side of the building's shutoff valve the leak is on",
+          "Whether the wet ground is supply water or drain water",
+          "What the pipe is made of, and its condition near the leak",
+          "Whether the line has been repaired before",
         ],
       },
       {
         type: "p",
-        text: "If you see any of these, ask about [water line repair](/water-line-services-tupelo-ms). One damaged spot can often be repaired. A line that has leaked several times may be better replaced.",
+        text: "One damaged spot can often be repaired. A line in poor condition, or one that keeps leaking, may be better replaced. Location matters for cost too: the water supplier normally looks after its side of the meter and the owner looks after the rest, but confirm the exact point with the supplier. Read more about [water line services](/water-line-services-tupelo-ms).",
       },
       { type: "h2", text: "Older Pipes: Repair One Leak or Repipe?" },
       {
         type: "p",
-        text: "The age of a house does not prove what pipe is inside it, because many homes have been partly updated. Start by [identifying your pipes](/blog/how-to-identify-your-homes-pipes). Rusty water, repeated leaks in different places, and falling pressure together are good reasons to ask about [repiping](/repiping-tupelo-ms).",
+        text: "Rusty water, repeated leaks, or falling pressure can point to worn pipes, but they do not tell you what the pipes are made of. Rust can also come from a water heater or from the public main. A plumber can look at the pipe you can reach and tell you whether one repair is enough.",
+      },
+      {
+        type: "p",
+        text: "To get a head start, see [how to identify your pipes](/blog/how-to-identify-your-homes-pipes). If leaks keep appearing in different places, ask for a [repiping](/repiping-tupelo-ms) assessment and compare it with the cost of more patches.",
       },
     ],
     faqs: [
       {
-        q: "Can a tenant request a plumber in Verona?",
-        a: "Yes, anyone can call and describe the problem. If the landlord is expected to pay, get their approval before work starts so there is no dispute later.",
+        q: "Who pays for plumbing repairs in a Verona rental?",
+        a: "It depends on the lease, the cause of the problem, and the housing rules that apply. Tell the landlord or manager promptly, and agree on who approves and pays before any paid work starts.",
       },
       {
         q: "Can one plumber look at several rental units in one visit?",
@@ -164,15 +220,15 @@ export const locations: LocationPage[] = [
       },
       {
         q: "My house in Verona is older. Should I worry about galvanized pipes?",
-        a: "Not automatically. Some older homes still have galvanized steel, and others have been repiped. Low pressure, rusty water, or repeated leaks are reasons to have the pipes checked.",
+        a: "Not automatically. Some older homes still have galvanized steel, and others have been repiped. If you have repeated leaks, low pressure, or rusty water, ask a plumber to check what is there.",
       },
       {
         q: "Do you handle plumbing for small businesses in Verona?",
-        a: "Yes. Commercial plumbing is available for shops, offices, and other small businesses, with visits planned around business hours where needed.",
+        a: "Yes, shops, offices, and other small businesses can request a plumber. Say which fixture or system is affected, whether it is stopping you from opening, and which hours suit you. Visits can be planned around business hours where needed.",
       },
       {
         q: "What should I do about a leak in Verona after hours?",
-        a: "Close the main shutoff valve, move belongings out of the water, and call. Emergency plumbing is available at any hour.",
+        a: "Stay out of the area if water is near outlets, appliances, or the electrical panel. If it is safe, close the main shutoff valve, then call. Emergency plumbing is available at any hour.",
       },
     ],
   },
@@ -197,63 +253,69 @@ export const locations: LocationPage[] = [
       "drain-cleaning-tupelo-ms",
     ],
     localBody: [
-      { type: "h2", text: "A Simple Meter Test for a Hidden Leak" },
+      { type: "h2", text: "On Public Water? Use Your Meter to Look for a Hidden Leak" },
       {
         type: "p",
-        text: "If your Shannon water bill has jumped and you cannot see a leak, your water meter can help you find out where the water is going.",
+        text: "If your Shannon water bill has jumped and you cannot see a leak, the meter can help narrow it down.",
       },
       {
         type: "list",
         items: [
-          "Turn off every tap, the washing machine, the ice maker, and any outdoor water.",
-          "Open the meter box and watch the small leak indicator for two minutes. If it moves, water is still flowing somewhere.",
-          "Close the main shutoff at the house and look again.",
-          "If the meter stops, the leak is probably inside the house. If it keeps moving, it is probably in the line between the meter and the house.",
+          "Turn off every tap, the washing machine, the ice maker, and any outdoor water. Make sure no toilet is refilling.",
+          "Open the meter box and watch the small leak indicator for a few minutes. If it moves, water is flowing somewhere past the meter.",
+          "Close the main shutoff for the house and look again. If the valve is stuck, do not force it.",
+          "The indicator stops: the leak is likely on the house side of that valve.",
+          "It keeps moving: the leak may be in the line between the meter and the valve, or in a branch that splits off before it, such as an outdoor tap.",
         ],
       },
       {
         type: "p",
-        text: "Tell the plumber the result. It decides whether the visit starts with indoor [leak detection](/leak-detection-tupelo-ms) or with the underground [water line](/water-line-services-tupelo-ms). There is a longer version in our guide to [checking for a hidden water leak](/blog/how-to-check-for-a-hidden-water-leak).",
+        text: "The test narrows the search, but it does not find the exact spot. Tell the plumber what you saw, because it helps decide between indoor [leak detection](/leak-detection-tupelo-ms) and work on the underground [water line](/water-line-services-tupelo-ms). Our guide to [checking for a hidden water leak](/blog/how-to-check-for-a-hidden-water-leak) also covers toilets.",
       },
-      { type: "h2", text: "On a Private Well? Check These First" },
+      { type: "h2", text: "On a Private Well? What to Check When Pressure Drops" },
       {
         type: "p",
-        text: "Some properties outside the center of Shannon may use a well instead of public water. A house on a well has no utility meter to test, and a pressure problem can start at the pump or pressure tank rather than in the pipes.",
+        text: "Some properties around Shannon may use a well. There is no utility meter to test, and the cause may be in the well equipment rather than the pipes.",
       },
       {
         type: "list",
         items: [
-          "See whether the breaker for the well pump has tripped.",
-          "Read the pressure gauge near the tank, if there is one.",
-          "Listen for a pump that switches on and off every few seconds.",
-          "Tell the plumber you are on a well when you book, so the right person and parts can be sent.",
+          "If you can do it safely, look for a breaker that has clearly tripped. Do not open the panel cover, and do not keep resetting a breaker that trips again.",
+          "Read the pressure gauge near the tank, if there is one, and write the number down.",
+          "Listen to the pump. Switching on and off every few seconds can come from the pressure tank, the pressure switch, a leak, or something else, so it needs a proper check.",
+          "If the pump runs without stopping and the pressure does not return, switch it off at its breaker or disconnect if that is safe, and call a well service company.",
         ],
       },
       {
         type: "p",
-        text: "For taste, smell, or staining, test the water before you buy equipment. The result shows which type of [water filtration](/water-filtration-tupelo-ms) would help, if any.",
+        text: "A plumber can help with the pipes, leaks, and fixtures in the house. Work on the well, the pump, or its controls may need a well specialist. Say that you are on a well when you call so you are pointed to the right person.",
+      },
+      { type: "h2", text: "Test Well Water Before You Buy a Filter" },
+      {
+        type: "p",
+        text: "An odd taste, smell, or stain does not tell you which treatment you need, and not every well needs one. Have the water tested first, then match the equipment to the result. Our [water filtration](/water-filtration-tupelo-ms) page explains the options.",
       },
     ],
     faqs: [
       {
-        q: "My water meter moves with everything turned off. What does that mean?",
-        a: "Water is leaving the system somewhere. A running toilet is a common cause, so check those first. If the toilets are fine, close the house shutoff and watch the meter again to see which side of the valve the leak is on.",
+        q: "Can a plumber repair a private well pump in Shannon?",
+        a: "Some plumbers handle the pipes and pressure problems on the house side only. The pump, pressure tank, and electrical controls may need a well service company. Mention the well when you call so this can be sorted out before a visit.",
       },
       {
-        q: "Do you serve homes outside Shannon's town limits?",
-        a: "Yes. The 38868 mailing area reaches past the center of town. Give your road name when you call so coverage and timing can be confirmed.",
-      },
-      {
-        q: "Does it matter whether my Shannon home has a well or public water?",
-        a: "Yes, for pressure and water quality problems. A well has its own pump and tank that may need checking, while public water problems may involve the supplier.",
+        q: "Should I install a filter if my well water smells or tastes odd?",
+        a: "Test the water first. Different problems need different treatment, and the wrong filter may do nothing. If the smell is only in the hot water, have the water heater checked.",
       },
       {
         q: "Who repairs an underground water line in Shannon?",
-        a: "It depends on where the leak is. The water supplier normally looks after its main and meter, and the property owner looks after the line from the meter to the house. A plumber can repair the owner's side.",
+        a: "It depends on where the leak is and on your water provider's rules. Ask the provider which section is theirs and which is yours. If it is on your side, a plumber can look at it and explain the repair.",
+      },
+      {
+        q: "Do you serve homes outside Shannon's town limits?",
+        a: "Many can be served, but a 38868 address does not confirm it by itself. Give your road name when you call so coverage and timing can be checked.",
       },
       {
         q: "Is emergency plumbing available in Shannon?",
-        a: "Yes, 24/7. For a burst pipe, shut off the main valve before you call. On a well, switch off the pump as well.",
+        a: "Yes, 24/7. For a burst pipe, close the main valve before you call. If you are on a well, switch off the pump too, as long as its switch is dry and safe to reach.",
       },
     ],
   },
@@ -281,16 +343,25 @@ export const locations: LocationPage[] = [
       { type: "h2", text: "Four Things to Tell a Plumber About a Mooreville Property" },
       {
         type: "p",
-        text: "Mooreville has its own ZIP code, 38857, but no town limits. Water and waste arrangements can change from one road to the next, so a few details at the start make a real difference.",
+        text: "Mooreville has its own ZIP code, 38857, but no town limits. Homes here can have different water, waste, and fuel arrangements, so a few details at the start make the visit easier.",
       },
       {
         type: "list",
         items: [
           "Your road and nearest crossroads. Say if the house sits back from the road, has a gate, or is hard to find in the dark.",
-          "Where your water comes from. The Mooreville-Richmond Water Association runs public systems here, and some properties may have a well.",
-          "Where your waste goes. Say if you have a septic tank and whether you know where its lid is.",
-          "What fuel your water heater uses: electric, natural gas, or propane.",
+          "Your water source: a public water association or a private well.",
+          "Your waste system: sewer or a septic tank, and whether you know where the tank lid is.",
+          "What your water heater runs on: electricity, natural gas, or propane.",
         ],
+      },
+      { type: "h2", text: "Public Water or a Private Well?" },
+      {
+        type: "p",
+        text: "If you are not sure, start with your mail. A bill from a water provider means you are on public water, and Mooreville-Richmond Water Association runs public systems here. A home on a well normally has its own pump and pressure tank. If you rent, ask the owner.",
+      },
+      {
+        type: "p",
+        text: "It matters most when the pressure drops. On public water, ask the association about a line break first. On a well, the trouble may be in the pump or tank, which may need a well service company.",
       },
       {
         type: "citation",
@@ -301,11 +372,11 @@ export const locations: LocationPage[] = [
       { type: "h2", text: "Find Your Shutoffs Before You Need Them" },
       {
         type: "p",
-        text: "On a larger lot, the meter can be a long walk from the house. Find the main shutoff now, clear the grass or soil away from the box, and check that everyone at home knows how to close it. If the valve will not turn, do not force it. Ask for it to be replaced during a [plumbing repair](/plumbing-repair-tupelo-ms) visit.",
+        text: "On a larger lot, the meter can be a long walk from the house. Find the main shutoff now, clear grass and soil away from the box, and make sure everyone at home knows how to close it. If the valve will not turn, do not force it. Ask for it to be replaced during a [plumbing repair](/plumbing-repair-tupelo-ms) visit.",
       },
       {
         type: "p",
-        text: "Pipes in crawl spaces, sheds, and outdoor taps freeze first in a cold spell. Our guide on [preventing frozen pipes](/blog/how-to-prevent-frozen-pipes) shows what to cover and when to let a tap drip.",
+        text: "Pipes in crawl spaces, sheds, and outdoor taps are among the first to freeze in a cold spell. Our guide on [preventing frozen pipes](/blog/how-to-prevent-frozen-pipes) shows what to cover and when to let a tap drip.",
       },
     ],
     faqs: [
@@ -314,20 +385,24 @@ export const locations: LocationPage[] = [
         a: "Yes. Coverage depends on your street or county road, not on town limits. Give the full address when you call.",
       },
       {
-        q: "Do you serve the whole 38857 area?",
-        a: "Service covers Mooreville and nearby properties, including homes on Highway 178 and the county roads off it. Your exact address is confirmed when you call.",
+        q: "Do you serve every address in 38857?",
+        a: "Not automatically. Service covers Mooreville and nearby roads, including Highway 178, but each address is checked when you call.",
       },
       {
-        q: "I have propane, not natural gas. Can my water heater still be repaired?",
-        a: "Water heater repair is available, but say that it is a propane unit when you call because the parts differ. If you smell gas, leave the house first and call your gas supplier or 911 from outside.",
+        q: "How do I know whether my home uses public water or a well?",
+        a: "Check for a water bill, or ask the owner or the water association. A private well normally has its own pump and pressure tank. Tell the plumber which one you have.",
       },
       {
-        q: "Do you repair furnaces in Mooreville?",
-        a: "No. This is a plumbing service only. Water heaters are covered, but furnaces and air conditioning need a heating and cooling company.",
+        q: "Can a propane water heater be repaired?",
+        a: "Ask when you call, and say that the unit runs on propane, because the parts differ from natural gas and not every plumber works on both. Have the brand and model from the label ready.",
+      },
+      {
+        q: "What should I do if I smell propane?",
+        a: "Leave the building right away. Do not touch light switches, use appliances, or light anything. Once you are outside and well away, call your propane supplier or 911. Call a plumber after they say it is safe.",
       },
       {
         q: "What if a pipe bursts in Mooreville overnight?",
-        a: "Close the main shutoff and call. Emergency plumbing is available 24/7. Good directions to the house help more than anything else at night.",
+        a: "Close the main shutoff if you can reach it safely, then call. Emergency plumbing is available 24/7. Clear directions to the house help a lot at night.",
       },
     ],
   },
@@ -338,7 +413,7 @@ export const locations: LocationPage[] = [
     title: "Plumber in Guntown, MS | Tupelo Plumber",
     h1: "Plumber in Guntown, MS",
     metaDescription:
-      "Plumber in Guntown, MS 38849. Is your 2000s home due for a new water heater, valves or supply hoses? Same-day repairs & emergency service available.",
+      "Plumber in Guntown, MS 38849. Check your water heater, hoses, valves and faucets, and plan small repairs together. Same-day & emergency service.",
     distanceNote: "Guntown is in northern Lee County, about 15 miles north of downtown Tupelo along the US-45 corridor, past Saltillo.",
     reasoning:
       "Tupelo Plumber connects Guntown homes with local plumbers for water heaters, fixtures, leaks, and drains. Same-day appointments are available for routine repairs, and emergency plumbing is available 24/7.",
@@ -352,19 +427,19 @@ export const locations: LocationPage[] = [
       "drain-cleaning-tupelo-ms",
     ],
     localBody: [
-      { type: "h2", text: "What Wears Out First in a 2000s Guntown Home" },
+      { type: "h2", text: "Plumbing Parts to Check in a Guntown Home" },
       {
         type: "p",
-        text: "Guntown's housing is newer than most of the area, with more than half of its homes built in 2000 or later. The pipes in a home that age may be fine for years. The parts attached to them often are not.",
+        text: "More than half of Guntown's homes were built in 2000 or later. That does not tell you how old the parts inside are, because heaters, hoses, and faucets may have been replaced since. A quick look around will tell you more.",
       },
       {
         type: "list",
         items: [
-          "Water heater: many tanks last around 10 to 15 years. Rust near the base, popping sounds, or hot water that runs out sooner are warnings.",
-          "Washing machine hoses: rubber hoses get brittle. Look for bulges and cracks, and ask about braided steel.",
-          "Toilet parts: a worn flapper lets water run silently into the bowl. See [why your toilet keeps running](/blog/why-is-my-toilet-running).",
-          "Shutoff valves under sinks: they seize when nobody uses them. Turn each one gently once a year.",
-          "Faucet cartridges: a drip that returns after you tighten the handle usually means a worn cartridge.",
+          "Water heater: find the age on the label. Tank units often last around 10 to 15 years. Rust, damp around the base, new noises, or uneven hot water are reasons to have it checked.",
+          "Washing machine hoses: look for cracks, bulges, rust at the ends, and drips. Replace damaged hoses promptly, and follow the machine maker's advice on type and timing.",
+          "Toilets: a worn flapper can waste water with no puddle to warn you. See [why your toilet keeps running](/blog/why-is-my-toilet-running).",
+          "Shutoff valves: look for crust or drips around the handle. If a valve is stiff or corroded, leave it alone and add it to your repair list.",
+          "Faucets: a steady drip may be a cartridge, a washer, or a seat, depending on the faucet.",
         ],
       },
       {
@@ -373,24 +448,36 @@ export const locations: LocationPage[] = [
         url: "https://censusreporter.org/profiles/16000US2829940-guntown-ms/",
         source: "Guntown profile at Census Reporter",
       },
-      { type: "h2", text: "Group Small Jobs into One Visit" },
+      { type: "h2", text: "Plan Several Small Repairs Together" },
       {
         type: "p",
-        text: "Several parts of the same age tend to fail within a few years of each other. Walk through the house with a notepad, list every drip, slow drain, and stiff valve, and read out the whole list when you call. A plumber can then bring parts for several [fixture repairs](/fixture-plumbing-tupelo-ms) together. If the heater is on the list, ask about [water heater installation](/water-heater-installation-tupelo-ms) before it fails, while you still have time to choose.",
+        text: "A dripping faucet, a running toilet, and a stiff valve are easy to put off one at a time. Walk through the house and write down everything that leaks, drains slowly, or does not work properly.",
+      },
+      {
+        type: "p",
+        text: "Read out the full list when you call, not just the biggest problem. The local plumber can tell you which [fixture repairs](/fixture-plumbing-tupelo-ms) may fit into the same visit and which parts are needed. Brand names and photos help.",
+      },
+      {
+        type: "p",
+        text: "If your water heater is getting old, ask about its condition on the same visit. You will have more time to compare [water heater installation](/water-heater-installation-tupelo-ms) options than you would after a leak.",
       },
     ],
     faqs: [
       {
         q: "When should I replace the water heater in a home built around 2005?",
-        a: "If it is the original tank, plan for it now. It is past the usual lifespan, and replacing it on your schedule is easier than after it leaks.",
+        a: "First check that it is the original, because it may have been changed. If it is, it is past the usual life of a tank unit, so have it assessed and start planning. A leak from the tank itself generally means replacement, while a leak at a valve or connection may be repairable.",
       },
       {
-        q: "My Guntown mailing address is outside the city. Do you still come out?",
-        a: "The 38849 ZIP code covers more than the city. Give your street address when you call and coverage can be confirmed.",
+        q: "Should I replace rubber washing machine hoses?",
+        a: "Replace them if you see cracks, bulges, rust, or drips. Otherwise, follow the replacement advice in the washing machine manual. Turning off the supply taps before a long trip also lowers the risk.",
       },
       {
         q: "Why won't the valve under my sink turn?",
-        a: "Valves that sit unused for years can seize. Do not force the handle, because it can snap or start leaking. A plumber can replace the valve with the water shut off at the main.",
+        a: "Valves that sit unused for years can seize. Do not force it, because it can snap or start leaking. A plumber can replace it with the water shut off at the main.",
+      },
+      {
+        q: "My Guntown mailing address is outside the city. Do you still come out?",
+        a: "The 38849 ZIP code covers more than the city. Give your street address when you call and coverage can be checked.",
       },
       {
         q: "Can I get same-day or emergency plumbing in Guntown?",
@@ -416,54 +503,78 @@ export const locations: LocationPage[] = [
       "drain-cleaning-tupelo-ms",
       "plumbing-repair-tupelo-ms",
       "water-heater-repair-tupelo-ms",
-      "backflow-prevention-tupelo-ms",
+      "fixture-plumbing-tupelo-ms",
     ],
     localBody: [
-      { type: "h2", text: "Plumbing Trouble at a Baldwyn Business" },
+      { type: "h2", text: "When a Plumbing Problem Disrupts a Baldwyn Business" },
       {
         type: "p",
-        text: "Baldwyn has a downtown of older commercial buildings and local shops. When the only restroom stops working, the goal is to limit the damage and get open again. Before the plumber arrives:",
+        text: "For a shop or office in Baldwyn, a leak or a closed restroom can mean lost trade. These steps limit the damage before the plumber arrives:",
       },
       {
         type: "list",
         items: [
           "Close the affected restroom or sink and put a sign on the door.",
-          "Turn off the small valve behind the toilet or under the sink. If that does not stop the water, use the main shutoff for the building.",
-          "Move stock and paper goods off the floor.",
-          "Ask next door whether they have the same problem. Shared walls sometimes mean shared pipes.",
-          "Find out who approves repairs, you or the building's owner, and have their number ready.",
+          "If the water comes from one toilet or sink, turn off the small valve that feeds it. If that does not stop it, use the building's main shutoff, but only if you know where it is and can reach it safely.",
+          "Move stock, paper goods, and power cords away from the water. Stay out if water is near outlets or equipment.",
+          "Ask the business next door whether it has the same problem. If it does, the cause may be the building or the water supply rather than your fixture.",
+          "Find out who can approve the repair, you or the building's owner, and have their number ready.",
         ],
       },
       {
         type: "p",
-        text: "Work can be planned before opening or after closing where needed. See [commercial plumbing](/commercial-plumbing-tupelo-ms) for the types of jobs covered.",
+        text: "When you call, say how the problem affects you: whether you can stay open, whether staff and customers still have a restroom, and which equipment is out of use. See [commercial plumbing](/commercial-plumbing-tupelo-ms) for the types of jobs covered.",
       },
       { type: "h2", text: "Plumbing Help for Baldwyn Homes" },
       {
         type: "p",
-        text: "At home, the most useful clue is whether a problem comes and goes or is getting worse. A drain that slows a little more each week can often be cleared before it blocks. A water heater that suddenly makes less hot water may need only one part. Write down when it started and what you have tried, including any drain cleaner, because the chemicals can burn whoever opens the pipe. Our guide on [what to do before the plumber arrives](/blog/what-to-do-before-the-plumber-arrives) covers the rest.",
+        text: "At home, the most useful clue is how the problem has changed. Note when it started, whether it comes and goes, and what you have already tried. A drain that slows a little more each week can often be cleared before it blocks, and a sudden drop in hot water may need only one part.",
+      },
+      { type: "h2", text: "Already Used a Chemical Drain Cleaner?" },
+      {
+        type: "p",
+        text: "Many drain cleaners can cause serious burns, and some give off dangerous fumes when mixed with other products. If you have used one:",
+      },
+      {
+        type: "list",
+        items: [
+          "Do not add a second product or any other cleaner.",
+          "Keep children and pets away, and follow the safety steps on the label.",
+          "Do not open the trap or take the drain apart yourself.",
+          "Tell the plumber the product name before work starts.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If someone is burned or feels unwell, call Poison Control at 1-800-222-1222, or 911 in an emergency. For the clog itself, see [drain cleaning](/drain-cleaning-tupelo-ms).",
+      },
+      {
+        type: "citation",
+        text: "For first aid advice, visit",
+        url: "https://www.poison.org",
+        source: "Poison Control",
       },
     ],
     faqs: [
       {
-        q: "Does it matter whether my Baldwyn address is in Lee or Prentiss County?",
-        a: "Not for requesting service. Both sides of the county line can call. Give your street address so coverage and timing can be confirmed.",
+        q: "Can a plumber come before my Baldwyn shop opens?",
+        a: "Often this can be arranged. Give your opening hours when you call, and the plumber who takes the job will confirm whether a visit before opening or after closing is possible.",
       },
       {
-        q: "Can a plumber come before my Baldwyn shop opens?",
-        a: "Ask for the time you need when you call. Commercial visits can be scheduled around business hours where needed.",
+        q: "Does it matter whether my Baldwyn address is in Lee or Prentiss County?",
+        a: "Not for requesting service. Both sides of the county line can call. Give your street address so coverage and timing can be checked.",
       },
       {
         q: "Do you serve rural addresses with a Baldwyn ZIP code?",
-        a: "The 38824 ZIP code reaches well beyond the city, and nearby communities such as Kirkville are part of the wider service range. Your address is confirmed when you call.",
+        a: "Many can be served, but the 38824 mailing area reaches well beyond the city, so the ZIP code alone does not confirm it. Give your street or county road when you call.",
       },
       {
         q: "I used drain cleaner and the sink is still blocked. What now?",
-        a: "Stop there and do not add a second product, because some are dangerous when mixed. Keep the water off, keep children and pets away, and tell the plumber exactly what you used.",
+        a: "Do not add anything else and do not open the pipe. Keep people and pets away, then call and say exactly which product you used and when.",
       },
       {
         q: "Is there emergency plumbing in Baldwyn on weekends?",
-        a: "Yes. Emergency calls are answered 24/7, including weekends and holidays.",
+        a: "Yes. Emergency calls are answered 24/7, including weekends and holidays. For a business, say whether you have had to close.",
       },
     ],
   },
@@ -491,49 +602,63 @@ export const locations: LocationPage[] = [
       { type: "h2", text: "Water Looks, Smells, or Tastes Different? Compare Your Taps" },
       {
         type: "p",
-        text: "The City of Fulton's public system uses treated surface water that it buys from another supplier, while many nearby towns use wells. When the water changes at your house, a quick comparison helps separate a supply issue from a plumbing one.",
+        text: "The City of Fulton buys its public water from the Northeast Mississippi Regional Water Supply District. Nearby communities can have other suppliers, so start with your own taps. These checks do not prove the cause, but they show whom to call first.",
       },
       {
         type: "list",
         items: [
-          "Only the hot water is affected: look at the water heater first. Sediment or a worn anode rod can cause color and smell.",
-          "Only one faucet is affected: unscrew the small screen on its tip and rinse it. That fixture is the likely cause.",
-          "Every tap is affected, hot and cold: ask your water supplier whether it has been flushing lines or repairing a main.",
-          "The first water of the morning is rusty, then clears: pipes inside the house may be corroding.",
+          "Only the hot water is affected: the water heater may be involved. Sediment, corrosion, or a reaction inside the tank can change color or smell. Have the heater checked.",
+          "Only one faucet is affected: if the small screen on its tip unscrews easily, rinse out any grit. If that does not help, the faucet or its supply line may need a closer look.",
+          "Every tap is affected, hot and cold: ask a neighbor. If they have it too, call the water supplier and ask about flushing or main repairs.",
+          "Rusty water keeps coming back: corrosion in the house pipes is one possible cause, but it can also start in the public lines. Find the source before you pay for a fix, even if the water clears after running.",
         ],
       },
       {
         type: "p",
-        text: "Our guide on [reading your water quality report](/blog/how-to-read-your-water-quality-report) explains the supplier's yearly results. If you still want treatment after that, a plumber can explain which [water filtration](/water-filtration-tupelo-ms) fits the problem.",
+        text: "If the change is sudden, ask your water supplier whether the water is safe to drink, and follow any official notice. Clear water is not proof that it is safe.",
+      },
+      {
+        type: "p",
+        text: "Our guide on [reading your water quality report](/blog/how-to-read-your-water-quality-report) explains the supplier's yearly results. Choose [water filtration](/water-filtration-tupelo-ms) only after a test shows what needs treating, because different filters remove different things.",
       },
       {
         type: "citation",
-        text: "Fulton's water source type is listed in the",
-        url: "https://echo.epa.gov/facilities/facility-search?mediaSelected=sdwa",
-        source: "EPA public water system search",
+        text: "Fulton's supplier is listed in the",
+        url: "https://apps.msdh.ms.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_st_code=MS&tinwsys_is_number=373&wsnumber=MS0290003",
+        source: "Mississippi State Department of Health water system record",
       },
-      { type: "h2", text: "Homes, Rentals, and Businesses in Fulton" },
+      { type: "h2", text: "Plumbing Help for Fulton Homes, Rentals, and Businesses" },
       {
         type: "p",
-        text: "As the county seat and home of Itawamba Community College, Fulton has houses, rentals, offices, and shops close together. Say which kind of building it is when you call. A leaking tank in a house and one above a shop ceiling may need different access, timing, and shutoffs.",
+        text: "As the county seat and home of Itawamba Community College, Fulton has houses, rentals, offices, and shops. A leaking tank in a house and a leak above a shop ceiling need different access and timing. When you call, say:",
+      },
+      {
+        type: "list",
+        items: [
+          "Whether it is a house, rental, office, or shop.",
+          "Which room or fixture is affected.",
+          "Whether water is leaking now or the problem comes and goes.",
+          "Whether you have turned the water off.",
+          "Whether a landlord, manager, or owner has to approve the repair.",
+        ],
       },
     ],
     faqs: [
       {
         q: "Why does only my hot water smell bad?",
-        a: "When the cold water is fine, the water heater is the likely source. Bacteria reacting with the tank's anode rod can cause a rotten-egg smell. If you might be smelling gas instead, leave the house and call your gas company or 911 from outside.",
+        a: "If the cold water smells normal, the water heater may be involved. A reaction between bacteria and the tank's anode rod can cause a rotten-egg smell, but have the heater checked before replacing parts. If you might be smelling gas instead, leave the building and call 911 or your gas company from outside.",
       },
       {
         q: "Is discolored water in Fulton a plumbing problem?",
-        a: "Sometimes. If every tap is affected and your neighbors see it too, call the water supplier first. If it is only in your house, or only in the hot water, a plumber should look at it.",
+        a: "It depends on where you see it. If several taps are affected and your neighbors have it too, call the water supplier first. If it is only in your building, or only in the hot water, a plumber can look for the source.",
       },
       {
         q: "Do you serve properties outside Fulton's city limits?",
-        a: "Yes, Fulton and the surrounding area are covered. Give your road name when you call so the address can be confirmed.",
+        a: "Many can be served, depending on the exact location. Give your street or road name when you call so the address can be checked.",
       },
       {
         q: "Do you work on commercial buildings in Fulton?",
-        a: "Yes. Commercial plumbing is available, with visits planned around business hours where needed.",
+        a: "Yes. Commercial plumbing requests are welcome. Ask about a visit around your business hours, and the plumber who takes the job will confirm the time.",
       },
       {
         q: "Can I reach an emergency plumber in Fulton late at night?",
@@ -565,24 +690,25 @@ export const locations: LocationPage[] = [
       { type: "h2", text: "Older Pontotoc Home: Fix the Leak or Repipe?" },
       {
         type: "p",
-        text: "About two-thirds of the homes inside Pontotoc were built before 1980, and roughly a third before 1960. Many will have had plumbing work since, so go by the condition of the pipe rather than the age of the house.",
+        text: "About two-thirds of the homes inside Pontotoc were built before 1980, by Census estimates. That alone does not mean your pipes need replacing, and some homes have already been repiped. What matters is the pipe material, its condition, and whether the trouble keeps coming back.",
       },
       {
         type: "list",
         items: [
-          "One leak at a joint, with good pipe around it: a repair normally makes sense.",
-          "A second or third leak in a different place: ask for the rest of the pipe to be checked before paying for another patch.",
-          "Weak flow at every tap plus rusty water: steel pipe may be closing up inside. Patching one spot will not bring the flow back.",
-          "Walls already open for a remodel: the easiest time to replace old pipe, because access is much of the work.",
+          "One leak, with sound pipe around it: a repair at that spot may be enough.",
+          "A second or third leak in a different place: ask for more of the pipe to be checked before paying for another patch.",
+          "Weak flow at every tap: have the cause found first. Corrosion inside old steel pipe is one possibility, but a valve, a pressure regulator, or the supply line can do the same.",
+          "Rusty water that keeps returning: find out whether it starts in your pipes, your water heater, or the public supply before you decide on new pipe.",
+          "Walls or floors already open for a remodel: ask about replacing old pipe while it can be reached. It may save opening them again.",
         ],
       },
       {
         type: "p",
-        text: "[Repiping](/repiping-tupelo-ms) does not always mean the whole house. Sometimes one branch, such as a bathroom, can be replaced first. Ask for both options so you can compare them.",
+        text: "[Repiping](/repiping-tupelo-ms) does not always mean the whole house. Depending on the layout, one branch or section may be enough. Ask what is recommended, why, and what the smaller option would be.",
       },
       {
         type: "citation",
-        text: "Home ages are survey estimates for homes inside the city limits, from the US Census Bureau's 2020–2024 American Community Survey:",
+        text: "Home ages are survey estimates for the city, not the whole county, from the US Census Bureau's 2020–2024 American Community Survey:",
         url: "https://censusreporter.org/profiles/16000US2859160-pontotoc-ms/",
         source: "Pontotoc profile at Census Reporter",
       },
@@ -590,6 +716,7 @@ export const locations: LocationPage[] = [
       {
         type: "list",
         items: [
+          "What did you find that makes a repair not enough?",
           "Which pipes will be replaced, and which will stay?",
           "What material will be used, and why?",
           "Where will walls or floors be opened, and who closes them up?",
@@ -601,23 +728,23 @@ export const locations: LocationPage[] = [
     faqs: [
       {
         q: "How do I know if my Pontotoc house needs repiping?",
-        a: "Look for a pattern: leaks in different places, falling pressure across the house, and rusty water. One leak alone is rarely enough reason. A plumber should look at the pipe itself before recommending it.",
+        a: "You need to know what the pipe is made of and what condition it is in, so ask a plumber to look at it. Leaks in several places are a good reason to ask. House age, rusty water, or low pressure alone do not settle it, because each can have other causes.",
       },
       {
         q: "Can I repipe one bathroom instead of the whole house?",
         a: "Often, yes. It depends on how the pipes branch and what they are made of. Ask whether the new section can be extended later.",
       },
       {
-        q: "Do you serve Ecru, Algoma, and other places near Pontotoc?",
-        a: "Communities such as Ecru and Algoma are part of the wider service range. Give your address when you call and coverage can be confirmed.",
+        q: "Do you serve communities outside Pontotoc?",
+        a: "It depends on your exact address and the plumber's coverage. Give your road name when you call so it can be checked before a visit is arranged.",
       },
       {
         q: "Do you handle plumbing for businesses in Pontotoc?",
-        a: "Yes. Commercial plumbing is available, including visits planned around opening hours where needed.",
+        a: "Yes. Commercial plumbing requests are welcome. If the work has to fit around opening hours, say so when you call.",
       },
       {
         q: "What if a pipe bursts in Pontotoc on a holiday?",
-        a: "Call. Emergency plumbing is available 24/7, holidays included. Turn off the main valve and open a low tap to drain the pressure while you wait.",
+        a: "Call. Emergency plumbing is available 24/7, holidays included. Turn off the main valve if you can reach it safely, and stay away from water near outlets or electrical equipment.",
       },
     ],
   },
@@ -645,54 +772,63 @@ export const locations: LocationPage[] = [
       { type: "h2", text: "Low Water Pressure in Nettleton: Narrow It Down" },
       {
         type: "p",
-        text: "Low pressure has very different causes depending on where you notice it. Try the taps in this order:",
+        text: "Low pressure can start at one fixture, in the house pipes, in the line from the meter, or with the water supplier. Where you notice it points to the next step:",
       },
       {
         type: "list",
         items: [
-          "One faucet is weak: clean the screen on the end of the spout. Grit there is the simplest cause.",
-          "Hot water is weak but cold is strong: the trouble is around the water heater or the hot pipes.",
-          "One bathroom is weak: a valve may be partly closed, or the branch feeding that room may be restricted.",
-          "The whole house is weak: check that the main shutoff is fully open, then call your water supplier.",
-          "Pressure is strong but drops when a second tap opens: the supply pipe may be too small or clogging inside.",
+          "One faucet is weak: grit in the aerator, the small screen on the spout, is a common cause. If cleaning it does not help, have the faucet and its supply line checked.",
+          "Hot water is weak but cold is strong: the restriction may be at the water heater, a hot-water valve, the faucet's own cartridge, or the hot pipes.",
+          "One bathroom is weak: a valve may be partly closed, a shower head may be clogged, or the branch feeding that room may be restricted.",
+          "The whole house is weak: ask a neighbor with the same water supplier. If they have it too, call the supplier. If not, have your shutoff, pressure regulator, and supply line checked.",
+          "Pressure drops when a second tap opens: a restricted or undersized pipe, a faulty regulator, or low incoming pressure may be the reason.",
         ],
       },
       {
         type: "p",
-        text: "A gauge that screws onto an outdoor tap gives you a real number to report. See [how to check your home water pressure](/blog/how-to-check-your-home-water-pressure), then read more about [water pressure repairs](/water-pressure-tupelo-ms).",
+        text: "Do not force a stuck valve or adjust the regulator yourself.",
+      },
+      { type: "h2", text: "What a Pressure Gauge Can and Cannot Tell You" },
+      {
+        type: "p",
+        text: "A gauge on an outdoor tap reads the pressure while no water is running. That number can look normal even when flow is poor, because some restrictions only show once water moves. Write down the reading, note what happens when a tap inside is opened, and give the plumber both. See [how to check your home water pressure](/blog/how-to-check-your-home-water-pressure) and [water pressure repairs](/water-pressure-tupelo-ms).",
       },
       { type: "h2", text: "Know Which Water Supplier You Have" },
       {
         type: "p",
-        text: "The City of Nettleton runs its own water system, and separate associations such as Wren and Cason also have Nettleton mailing addresses. The name on your bill tells you whom to ask about a main break or planned work. Two neighbors on different systems can have very different pressure on the same day.",
+        text: "A Nettleton mailing address does not tell you who supplies your water. At least three suppliers are based here. The City of Nettleton and Wren pump from their own wells. Cason buys treated water from the Northeast Mississippi Regional Water Supply District. A main break on one system may not affect a neighbor on another, so compare with someone who has the same supplier.",
+      },
+      {
+        type: "p",
+        text: "Your water bill has the supplier's name and phone number. Call them first about an outage, a main break, or planned work.",
       },
       {
         type: "citation",
-        text: "Public water systems are listed in the",
-        url: "https://echo.epa.gov/facilities/facility-search?mediaSelected=sdwa",
-        source: "EPA public water system search",
+        text: "Each supplier's water source is in the state health department's records, such as the",
+        url: "https://apps.msdh.ms.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_st_code=MS&tinwsys_is_number=556&wsnumber=MS0410008",
+        source: "City of Nettleton water system record",
       },
     ],
     faqs: [
       {
         q: "Why did my water pressure drop suddenly?",
-        a: "A sudden drop at every tap often means a main break, a valve that has been closed, or a leak on your line. Ask a neighbor or your supplier first. If only your house is affected, look for wet ground and call a plumber.",
+        a: "First ask a neighbor on the same water supplier. If they lost pressure too, call the supplier about a main break or outage. If only your house is affected, a plumber can check the shutoff, regulator, supply line, and pipes. Wet ground can be a clue, but a leak may not show.",
       },
       {
         q: "Can water pressure be too high?",
-        a: "Yes. Banging pipes, dripping relief valves, and hoses that fail early can all come from high pressure. A plumber can test it and check or fit a pressure-reducing valve.",
+        a: "Yes. High pressure puts strain on pipes, fixtures, and appliance hoses. Banging pipes, a dripping relief valve, or hoses that keep failing can be warning signs, but each can have another cause. A plumber can measure the pressure and check whether a pressure-reducing valve is needed or faulty.",
       },
       {
         q: "Do you cover both the Lee and Monroe County sides of Nettleton?",
-        a: "Yes. The city sits across the county line, and both sides can request service. Give your street address when you call.",
+        a: "Yes, both sides of the city can request service. Give your street address when you call so the plumber's coverage and timing can be checked.",
       },
       {
         q: "Do you serve Nettleton addresses outside the city?",
-        a: "The 38858 ZIP code includes addresses outside the city. Coverage is confirmed from your street or road name.",
+        a: "Many can be served, but the 38858 ZIP code alone does not confirm it. Give your street or road name when you call.",
       },
       {
         q: "No water at all in Nettleton. Is that an emergency?",
-        a: "Check with your supplier for an outage first. If there isn't one, call any time, day or night. Turn off an electric water heater at the breaker so it does not run without water.",
+        a: "Check with your supplier for an outage or planned work first. If only your property is affected, call any time, day or night. If the water heater may have drained, keep it off until the tank is full again.",
       },
     ],
   },

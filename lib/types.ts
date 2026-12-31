@@ -34,6 +34,7 @@ export type LocationPage = {
   faqs: FAQItem[];
   localBody?: ContentBlock[]; // town-specific sections, rendered after the intro paragraph
   featuredServiceSlugs?: string[]; // services most relevant to this town (falls back to first 8 services)
+  serviceNotes?: Record<string, string>; // optional short line under a service link, keyed by service slug; write it for this town only
   brief?: boolean; // true for intentionally shorter pages
 };
 

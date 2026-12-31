@@ -341,70 +341,81 @@ relatedServiceSlugs: [
     body: [
       {
         type: "p",
-        text: "Plumbing problems at a business come with a different set of concerns than at a home — downtime affects customers and operations, not just convenience. Commercial plumbing service covers the same range of work as residential, applied with that difference in mind.",
+        text: "Tupelo Plumber connects Tupelo businesses with local plumbers for leaks, drains, water heaters, and emergencies. When you call, say what has stopped working and when you open. That helps the plumber plan around your customers and staff.",
       },
-      { type: "h2", text: "What's Covered" },
+      { type: "h2", text: "What Commercial Plumbing Jobs Are Covered?" },
       {
         type: "list",
         items: [
-          "General repairs — leaks, fixture issues, everyday problems",
-          "Emergency situations affecting the business",
-          "Drains and sewer lines — commercial kitchens and heavier drain demands",
-          "Water heaters — commercial-scale needs",
-          "New construction and remodeling — build-outs, renovations, tenant improvements",
-          "Backflow prevention testing — often required by code for commercial properties with irrigation or fire suppression connections",
+          "Leaks, toilets, sinks, and other everyday repairs",
+          "[Emergency plumbing](/emergency-plumbing-tupelo-ms), 24 hours a day",
+          "[Drain cleaning](/drain-cleaning-tupelo-ms) and sewer lines, including kitchen drains",
+          "[Water heaters](/water-heater-repair-tupelo-ms)",
+          "[Remodels and new spaces](/new-construction-remodeling-plumbing-tupelo-ms)",
+          "[Backflow preventers](/backflow-prevention-tupelo-ms), where the law calls for one",
         ],
       },
-      { type: "h2", text: "What's Different About Commercial Plumbing" },
-      {
-        type: "p",
-        text: "The underlying plumbing work isn't fundamentally different from residential — a clogged drain or a failing water heater behaves the same way regardless of the building type. What changes is the surrounding context: higher usage volume, code requirements specific to commercial properties, and the operational impact of downtime. A restaurant's grease trap and heavy drain demand, for instance, is a different maintenance picture than a typical home kitchen.",
-      },
-      { type: "h2", text: "Working Around Business Hours" },
-      {
-        type: "p",
-        text: "Scheduling around a business's operating hours to limit disruption is a normal part of commercial work — worth raising directly when describing the job. Before- or after-hours service can often be arranged for work that would otherwise interrupt customers or staff.",
-      },
-      { type: "h2", text: "Types of Commercial Properties Served" },
+      { type: "h2", text: "Which Businesses Can Call?" },
       {
         type: "list",
         items: [
-          "Retail and office spaces",
-          "Restaurants and food service, including grease trap and kitchen drain concerns",
-          "Multi-unit and rental properties",
-          "Light industrial and warehouse space",
+          "Shops and offices",
+          "Restaurants and other kitchens, including grease trap problems",
+          "Rental and multi-unit buildings",
+          "Warehouses and light industry",
         ],
       },
-      { type: "h2", text: "Commercial Emergency Plumbing" },
+      { type: "h2", text: "How Is Commercial Plumbing Different From Home Plumbing?" },
       {
         type: "p",
-        text: "A business emergency gets the same 24/7 response as a residential one, with added attention to protecting inventory, minimizing customer-facing disruption, and coordinating with staff or management on-site. See Emergency Plumbing for what counts as an emergency and what to do while help is on the way.",
+        text: "The pipes work the same way, but the stakes are different. More people use the fixtures, some building rules are stricter, and a closed restroom can cost you trade. A busy restaurant drain also needs more care than a home kitchen sink.",
+      },
+      { type: "h2", text: "Can Work Be Done Outside Business Hours?" },
+      {
+        type: "p",
+        text: "Visits before opening or after closing can often be arranged. Ask when you call, and the plumber who takes the job will confirm the time.",
+      },
+      { type: "h2", text: "What to Have Ready When You Call" },
+      {
+        type: "list",
+        items: [
+          "The address and the best door to use",
+          "Which fixtures are affected, and whether you can stay open",
+          "Where the main water shutoff is",
+          "Who can approve the work, such as the owner or landlord",
+          "Any building rules on access, parking, or paperwork",
+        ],
+      },
+      { type: "h2", text: "What to Do in a Business Plumbing Emergency" },
+      {
+        type: "p",
+        text: "Shut off the water if you can reach the valve safely. Keep staff and customers away from wet floors, and stay clear of water near outlets or equipment. Move stock if it is safe, then call. The [emergency plumbing](/emergency-plumbing-tupelo-ms) page explains what to do while you wait.",
       },
     ],
     faqs: [
       {
         q: "What commercial plumbing services are offered?",
-        a: "Everything from general repairs and emergency service to drains, water heaters, new construction/remodeling plumbing, and backflow prevention testing.",
+        a: "Repairs, emergencies, drains, sewer lines, water heaters, remodels, and backflow preventers. Describe the job when you call so it can be matched to a plumber who does that work.",
       },
       {
         q: "Can plumbing work be scheduled around business hours?",
-        a: "Working around a business's operating hours to minimize disruption is a normal part of commercial scheduling, including before- or after-hours service where needed.",
+        a: "Often, yes. Say when you open and close, and the plumber will confirm what is possible.",
       },
       {
         q: "Do you work with restaurants and commercial kitchens?",
-        a: "Yes — commercial kitchens have their own drain and grease trap considerations, and that's a regular part of commercial service.",
+        a: "Yes. Kitchen drains and grease traps are common reasons to call. Say whether you can still run the kitchen.",
       },
       {
-        q: "Is backflow prevention testing required for my business?",
-        a: "It depends on the property type and local code — properties with irrigation or fire suppression systems are the most common candidates. See Backflow Prevention for more detail.",
-      },
-      {
-        q: "Is commercial plumbing handled differently from residential?",
-        a: "The plumbing work itself is similar, but commercial properties often have higher usage volume, specific code requirements, and scheduling needs tied to business hours.",
+        q: "Is backflow testing required for my business?",
+        a: "It depends on what your water line connects to. Mississippi law requires a yearly test for high hazard devices, but it exempts many low-risk connections. Your water supplier can tell you which applies.",
       },
       {
         q: "Do you handle emergency plumbing for businesses?",
-        a: "Yes — the same 24/7 emergency response applies to commercial properties as residential.",
+        a: "Yes. Emergency calls are answered 24/7, for businesses as well as homes.",
+      },
+      {
+        q: "Can a tenant call, or does it have to be the landlord?",
+        a: "A tenant can call. Check your lease first, because the landlord may have to approve or pay for the work.",
       },
     ],
     relatedServiceSlugs: [
@@ -1023,7 +1034,7 @@ relatedServiceSlugs: [
       },
       {
         q: "What is the average lifespan of a water heater?",
-        a: "Typical storage tank water heaters last roughly 8-12 years.",
+        a: "Usually 10 to 15 years for a standard storage tank. Water quality and upkeep can make that shorter or longer.",
       },
       {
         q: "Should I flush my water heater?",
@@ -1061,105 +1072,101 @@ relatedServiceSlugs: [
     body: [
       {
         type: "p",
-        text: "Whether an old unit has failed beyond repair or a new build needs a water heater from scratch, installation involves more than swapping one unit for another — the right type, fuel source, and sizing all affect how well the new water heater actually performs for the household it serves.",
+        text: "Installing a water heater means choosing the right type, size, and fuel, then connecting it safely. A straight swap for the same kind of unit is usually the simplest job. Changing from gas to electric, or from a tank to tankless, takes more work.",
       },
-      { type: "h2", text: "When Replacement Makes More Sense Than Repair" },
+      { type: "h2", text: "Is It Time to Replace Your Water Heater?" },
       {
         type: "p",
-        text: "A leaking tank, repeated failures, frequent repairs, or an aging unit can all be reasons to consider replacement. The right choice depends on the condition of the unit, what the repair would actually involve, and how much service life the unit likely has left — not simply its age on its own. See Water Heater Repair if the unit's current problem hasn't been diagnosed yet; a problem doesn't automatically mean replacement is the answer.",
+        text: "A tank usually lasts 10 to 15 years. Age alone is not a reason to replace it, but these signs are worth a call:",
       },
-      { type: "h2", text: "Signs Your Water Heater May Need Replacement" },
       {
         type: "list",
         items: [
-          "The tank itself is leaking, rather than a fitting or connection",
-          "The unit has needed repeated repairs",
-          "Hot water has become increasingly unreliable",
-          "Visible corrosion or deterioration on the tank or connections",
-          "The unit no longer keeps up with the household's hot water demand",
+          "The tank itself is leaking, not just a pipe or fitting",
+          "It has needed several repairs",
+          "There is rust on the tank or its connections",
+          "You run out of hot water more often than you used to",
         ],
       },
-      { type: "h2", text: "Choosing the Right Water Heater" },
-      { type: "h2", text: "Tank vs. Tankless" },
       {
         type: "p",
-        text: "A tank water heater stores and continuously heats a reserve of hot water; a tankless unit heats water on demand as it flows through, with no standby tank. Which one fits better depends on household hot water demand, available utilities, installation space, and budget. Tankless units typically cost more upfront and can provide continuous hot water within the system's rated flow and capacity. See Tankless Water Heaters for a deeper look at that option specifically.",
+        text: "A leaking tank usually has to be replaced. One bad part in a sound unit can often be fixed. If you do not know the cause yet, start with [water heater repair](/water-heater-repair-tupelo-ms). To find the unit's age, see [how to tell how old your water heater is](/blog/how-to-tell-how-old-your-water-heater-is).",
       },
-      { type: "h2", text: "Gas vs. Electric" },
+      {
+        type: "citation",
+        text: "The usual tank life is from this",
+        url: "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/tankless_water_heaters.pdf",
+        source: "US Department of Energy Building America guide",
+      },
+      { type: "h2", text: "Tank or Tankless?" },
       {
         type: "p",
-        text: "Selection is often largely determined by what utility connections are already available at the installation location, but it can also depend on electrical capacity, venting requirements for gas units, and the specific installation space. Switching fuel types — gas to electric or the reverse — isn't a simple one-for-one swap, since it can involve different connections, venting, or electrical requirements than the existing setup. The right fit for a given home is confirmed during the installation assessment rather than decided in the abstract.",
+        text: "A tank stores hot water and usually costs less to buy. A tankless unit heats water as you use it, takes less space, and can last longer, but costs more at the start. Compare them on our [tankless water heaters](/tankless-water-heaters-tupelo-ms) page.",
       },
-      { type: "h2", text: "Sizing" },
+      { type: "h2", text: "Gas or Electric?" },
       {
         type: "p",
-        text: "Correct sizing depends on household size, typical hot water usage, and peak demand — multiple showers running at once, along with appliances like a dishwasher or washing machine, is a different sizing situation than a single-occupant household. For a tank system, recovery capacity (how quickly the tank reheats after use) factors in alongside overall tank size. Getting sizing right matters for both comfort and the practical cost of the unit.",
+        text: "The easiest choice is usually the one you already have. A gas unit needs a gas line and a vent. An electric unit needs the right circuit. You can switch, but new lines or wiring add to the cost.",
       },
-      { type: "h2", text: "What Water Heater Installation Involves" },
+      { type: "h2", text: "What Size Water Heater Do You Need?" },
+      {
+        type: "p",
+        text: "Size depends on your busiest hour, not only on how many people live there. Count the showers, laundry, and dishes that happen close together. For a tank, look at two things: how much it holds, and how fast it reheats.",
+      },
+      { type: "h2", text: "What Happens During Installation?" },
       {
         type: "list",
         items: [
-          "Assessing the existing setup or installation location",
-          "Determining the appropriate water heater type and capacity for the household",
-          "Checking available fuel and electrical connections",
-          "Confirming installation requirements and compatibility with the space",
-          "Removing the existing unit, when replacement is involved",
-          "Installing and connecting the new water heater",
-          "Checking connections and confirming the system is operating correctly",
+          "The plumber checks the space, pipes, and gas or electrical supply",
+          "You agree on the type, size, and price",
+          "The old unit is drained and removed, if there is one",
+          "The new unit is set in place and connected",
+          "The plumber checks for leaks, checks the vent on a gas unit, and tests the hot water",
         ],
       },
-      { type: "h2", text: "Why Professional Installation Matters" },
       {
         type: "p",
-        text: "Correct installation isn't just connecting a new unit — it involves confirming compatibility with the home's existing plumbing and electrical or gas setup, proper venting where applicable, correct sizing for the household, and safe operation once everything's connected. Getting any of these wrong can affect how well the unit performs or how safely it operates, which is why installation is handled as an assessed job rather than a standardized swap.",
+        text: "Ask who takes the old unit away, and whether the job needs a permit.",
       },
-      { type: "h2", text: "Water Heater Replacement vs. New Installation" },
+      { type: "h2", text: "Why Not Install It Yourself?" },
       {
         type: "p",
-        text: "Replacement means swapping out an existing water heater that's failing, aging, or no longer the right fit for the household. New installation means putting in a water heater where one doesn't currently exist — most commonly as part of new construction or a larger remodeling project. See New Construction & Remodeling for how that's coordinated with a broader build or renovation timeline.",
+        text: "A mistake can cause a gas leak, a shock, a flood, or deadly fumes from a bad vent. A tank also needs a working relief valve so pressure cannot build up. This is a job for someone trained to do it.",
       },
-      { type: "h2", text: "Factors That Affect the Right Installation" },
+      { type: "h2", text: "Adding a Water Heater to a New Home or Remodel" },
       {
         type: "p",
-        text: "Beyond the unit itself, the installation location, existing plumbing configuration, available space, and how the new unit needs to connect into the home's current setup all factor into what a given installation actually involves. This is part of why an in-person assessment, rather than a decision made over the phone alone, is the most reliable way to confirm what's needed.",
+        text: "Plan it early, before the walls are closed. The location decides where the water, gas, power, and vent lines go. See [new construction and remodeling](/new-construction-remodeling-plumbing-tupelo-ms) for how this fits with other work.",
       },
     ],
     faqs: [
       {
         q: "When should I replace my water heater instead of repairing it?",
-        a: "An older unit with a major failure, or one needing repeated repairs, is often more cost-effective to replace — but the right call depends on the unit's actual condition.",
+        a: "Replace it if the tank is leaking, or if repairs keep adding up on an old unit. If one part has failed and the tank is sound, a repair is often enough.",
       },
       {
         q: "What size water heater do I need?",
-        a: "Sizing depends on household size, hot water usage patterns, and how much simultaneous demand the household places on the system.",
+        a: "It depends on how much hot water you use in your busiest hour. Tell the plumber how many people live there and what runs at the same time.",
       },
       {
         q: "Should I choose gas or electric?",
-        a: "Largely determined by what utility connections are already available, though electrical capacity and venting requirements can also factor in.",
+        a: "Staying with what you have is usually simplest. Switching may need a new gas line, vent, or circuit.",
       },
       {
-        q: "What's the difference between a tank and tankless water heater?",
-        a: "A tank stores and continuously heats a reserve of water; a tankless unit heats water on demand with no standby tank. See Tankless Water Heaters for more detail.",
+        q: "What's the difference between a tank and a tankless water heater?",
+        a: "A tank keeps hot water stored. A tankless unit heats it as you use it.",
       },
       {
-        q: "Can an existing water heater be replaced with a different type?",
-        a: "Often, yes — switching between tank and tankless, or gas and electric, is possible depending on existing utilities, available space, and installation requirements, which get confirmed during an assessment.",
-      },
-      {
-        q: "Can a water heater be installed during a remodeling project?",
-        a: "Yes — new water heater installation is a normal part of new construction and remodeling work. See New Construction & Remodeling.",
-      },
-      {
-        q: "What should I consider before replacing my water heater?",
-        a: "Unit type, fuel source, sizing, available space, and installation requirements are the main factors — along with whether the current unit's issue is actually something that needs replacement at all.",
-      },
-      {
-        q: "How do I know if my water heater needs repair or replacement?",
-        a: "A leaking tank or repeated failures tend to point toward replacement, while a single component issue on an otherwise sound unit is often a repair. See Water Heater Repair for how that diagnosis is made.",
+        q: "Can I change to a different type of water heater?",
+        a: "Often, yes. The gas, power, vent, and space need to be checked first.",
       },
       {
         q: "How long does water heater installation take?",
-        a: "It varies depending on the existing setup, the type of unit being installed, access to the installation location, and whether any modifications are needed — a straightforward replacement is typically quicker than a new installation requiring new connections.",
+        a: "It depends on the job. Replacing a unit with the same type is usually quicker than adding new lines or a vent. Ask for a time when you get the price.",
+      },
+      {
+        q: "Will I have hot water while I wait for a new unit?",
+        a: "Maybe, if the old one still works safely. If the tank is leaking, turn off its water and power or gas if you can do so safely, then call.",
       },
     ],
     relatedServiceSlugs: [
@@ -1182,117 +1189,119 @@ relatedServiceSlugs: [
     body: [
       {
         type: "p",
-        text: "A tankless water heater heats water as it flows through the unit instead of storing and continuously heating a tank of water. That removes the standby tank altogether, but it also means performance depends on the system's rated capacity rather than how much water happens to be sitting in a tank.",
+        text: "A tankless water heater heats water as it flows through, instead of keeping a tank hot. It saves space and does not run out the way a tank does, but it can only heat so much water at once. It suits homes that can meet its gas, power, and venting needs.",
       },
-      { type: "h2", text: "What Is a Tankless Water Heater?" },
+      { type: "h2", text: "Tankless or Tank: What Is the Difference?" },
       {
-        type: "p",
-        text: "Water enters the unit, passes over a heating element or heat exchanger, and comes out hot — all in the time it takes to flow through, with no tank storing water in advance. Because there's no reservoir, a tankless unit's performance depends on its rated flow and heating capacity relative to how much hot water is actually being asked of it at once, along with the temperature of the water coming in.",
+        type: "list",
+        items: [
+          "Space: a tankless unit is small and often hangs on a wall. A tank needs floor space.",
+          "Hot water: a tankless unit keeps going, up to its flow limit. A tank gives you what is stored, then needs time to reheat.",
+          "Cost: tankless usually costs more to buy and install.",
+          "Life: tankless units can last more than 20 years, compared with 10 to 15 years for a tank.",
+          "Energy: a tankless unit does not lose heat from a stored tank all day.",
+        ],
       },
-      { type: "h2", text: "Tankless vs. Traditional Tank Water Heaters" },
       {
-        type: "p",
-        text: "Tankless systems have some real advantages: on-demand heating with no large storage tank, a smaller, often wall-mounted footprint, reduced standby heat loss since there's no tank sitting full of hot water around the clock, and often a longer service life than a typical tank unit. The tradeoffs are a higher upfront equipment cost, flow and capacity limits that depend on the specific unit, more particular installation requirements, and system sizing that matters more than it does with a tank.",
-      },
-      {
-        type: "p",
-        text: "A traditional tank system stores and continuously heats a reserve of hot water. It generally costs less upfront, needs physical space for the tank, and draws from that stored reserve during periods of high demand rather than heating water in real time. Neither type is universally better — the right choice depends on the household and the installation itself.",
+        type: "citation",
+        text: "The lifespan figures are from this",
+        url: "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/tankless_water_heaters.pdf",
+        source: "US Department of Energy Building America guide",
       },
       { type: "h2", text: "Is a Tankless Water Heater Right for Your Home?" },
       {
         type: "p",
-        text: "Suitability depends on more than household size. Relevant factors include how much hot water demand happens simultaneously (multiple showers, a dishwasher, and a washing machine all running at once is a different situation than one fixture at a time), the flow rate and temperature rise a household actually needs, the incoming water temperature, available fuel source and electrical capacity, the installation location, and budget. A properly sized tankless system can provide continuous hot water while demand stays within its rated flow and heating capacity — but demand that exceeds that capacity will still be limited, the same way an undersized tank runs out.",
+        text: "Think about your busiest hour. If two showers and the washing machine run together, the unit must be big enough for all three. Tankless may be a good fit if:",
       },
-      { type: "h2", text: "Tankless Water Heater Sizing" },
-      {
-        type: "p",
-        text: "Sizing a tankless unit is a different calculation than choosing a tank's storage capacity. It comes down to the maximum simultaneous flow the household needs — how many fixtures might reasonably run at once — along with the temperature rise required, which depends on how cold the incoming water is relative to the desired output temperature. Available gas or electrical capacity at the installation location also factors in, since larger-capacity units require more fuel or power to operate. The right size for a specific home is confirmed against the manufacturer's rated output during an assessment, not estimated from a general rule.",
-      },
-      { type: "h2", text: "Tankless Water Heater Installation" },
       {
         type: "list",
         items: [
-          "Assess the existing system and installation location",
-          "Determine the appropriate tankless system and capacity for the household",
-          "Confirm available fuel or electrical service",
-          "Evaluate required connections and installation conditions",
-          "Address venting requirements for applicable gas systems",
-          "Connect water lines and system components",
-          "Configure and test the system",
-          "Confirm proper operation",
+          "You plan to stay in the home for years",
+          "You need the floor space",
+          "You have gas service, or enough electrical capacity",
+          "There is a safe route for a vent, if the unit burns gas",
         ],
       },
       {
         type: "p",
-        text: "See Water Heater Installation for the broader installation and replacement process that applies across water heater types.",
+        text: "A standard tank may be the better choice if you want the lowest starting cost, or if your gas or electrical supply would need a big upgrade.",
       },
-      { type: "h2", text: "Tankless Water Heater Maintenance" },
+      { type: "h2", text: "What Size Tankless Water Heater Do You Need?" },
       {
         type: "p",
-        text: "Maintenance needs vary by unit and water conditions. Mineral and scale buildup inside the heat exchanger is the most common long-term concern, particularly with harder water, since it can affect efficiency and performance over time. Some systems have filters that need periodic attention. Manufacturer-specific maintenance recommendations are the most reliable guide for a given unit, rather than a single fixed interval that applies to every system.",
+        text: "Size depends on two things: how many taps run at once, and how much the water must be warmed. Add up the flow of the fixtures you use together. As one example, the Energy Department guide says some gas units can heat more than five gallons a minute by 60°F, which is generally enough for two showers. Check the maker's rating before you buy.",
       },
-      { type: "h2", text: "Repairing an Existing Tankless Water Heater" },
+      { type: "h2", text: "What Does Installation Involve?" },
       {
-        type: "p",
-        text: "Tankless units have their own set of failure points, distinct from a tank system's troubleshooting — flow sensors, heat exchangers, ignition components on gas units, and error codes the unit itself can display. Common symptoms include inconsistent hot water, a unit that isn't heating at all, reduced flow, or an active error condition. Diagnosis depends on the specific unit and symptoms, so a plumber identifying the actual cause is more reliable than guessing from the symptom alone. See Water Heater Repair for general water heater troubleshooting that applies across unit types.",
-      },
-      {
-        type: "h2",
-        text: "When Tankless Repair May Make More Sense Than Replacement",
-      },
-      {
-        type: "p",
-        text: "Whether to repair or replace a tankless unit depends on its age and condition, what the specific failure is, whether replacement components are reasonably available, and whether the unit still meets the household's current hot water demand. A component-level issue on an otherwise sound unit is often repairable; a unit that's failed significantly or no longer meets household needs may be a better candidate for replacement.",
-      },
-      {
-        type: "h2",
-        text: "Can You Replace a Traditional Water Heater With Tankless?",
+        type: "list",
+        items: [
+          "Check the gas or electrical supply",
+          "Choose the unit size and where it will go",
+          "Plan the vent, for a gas unit",
+          "Connect the water lines",
+          "Set the temperature and test the unit",
+        ],
       },
       {
         type: "p",
-        text: "Often, yes, but it's not always a simple one-for-one equipment swap. Switching from tank to tankless can involve evaluating available fuel source, electrical capacity, venting requirements for gas units, how water lines connect, the installation location, and whether the plumbing configuration needs any adjustment. See Water Heater Installation for how that evaluation works.",
+        text: "Swapping a tank for a tankless unit is often possible, but it is not a simple exchange. The gas line, wiring, or vent may need to change. Ask for those costs in the estimate. Our [water heater installation](/water-heater-installation-tupelo-ms) page covers the wider process.",
+      },
+      { type: "h2", text: "How Do You Look After a Tankless Water Heater?" },
+      {
+        type: "p",
+        text: "Minerals can build up inside the part that heats the water. Over time, that can slow the flow and cut the heat. Many units need to be flushed, and some have a filter to clean. Follow the schedule in the owner's manual.",
+      },
+      { type: "h2", text: "Tankless Water Heater Problems and Repair" },
+      {
+        type: "p",
+        text: "Many faults come down to one part, such as a flow sensor, the igniter, or a blocked filter. Tell the plumber:",
+      },
+      {
+        type: "list",
+        items: [
+          "The error code on the display",
+          "Whether there is no hot water, or it runs hot and cold",
+          "Whether it happens at one tap or all of them",
+          "The brand and age of the unit",
+        ],
+      },
+      {
+        type: "p",
+        text: "Repair often makes sense when one part has failed and the rest is sound. Replacement is worth discussing if parts are hard to get, or if the unit is too small for your home. See [water heater repair](/water-heater-repair-tupelo-ms) for problems shared by all types.",
       },
     ],
     faqs: [
       {
-        q: "What is a tankless water heater?",
-        a: "A water heater that heats water on demand as it flows through the unit, rather than storing and continuously heating a tank of water in advance.",
-      },
-      {
         q: "Are tankless water heaters worth it?",
-        a: "It depends on the household — tankless systems offer space savings and reduced standby heat loss, but cost more upfront. The right fit depends on hot water demand, budget, and installation requirements.",
+        a: "They can be, if you value the space, the longer life, and steady hot water. They cost more at the start, so they suit people who plan to stay in the home.",
       },
       {
-        q: "Can a tankless water heater run multiple showers at once?",
-        a: "It depends on the unit's rated flow capacity, the incoming water temperature, and the required temperature rise — demand within the unit's capacity is fine, but exceeding it will limit performance the same way an undersized tank would.",
+        q: "Can a tankless water heater run two showers at once?",
+        a: "Yes, if it is sized for it. When demand goes over the unit's limit, the water runs cooler or slower.",
       },
       {
         q: "How long do tankless water heaters last?",
-        a: "Tankless units can have a longer service life than many traditional tank systems, though actual lifespan depends on the unit, water conditions, and maintenance.",
+        a: "They can last more than 20 years, according to Energy Department guidance. A tank usually lasts 10 to 15. Water quality and upkeep affect both.",
+      },
+      {
+        q: "Does a tankless water heater give hot water right away?",
+        a: "Not always. The water still has to travel from the unit to the tap, and the unit needs a few seconds to start.",
       },
       {
         q: "Do tankless water heaters need maintenance?",
-        a: "Maintenance needs can be important depending on the system and local water conditions, particularly around mineral and scale buildup in the heat exchanger.",
+        a: "Yes. Many need regular flushing to clear mineral buildup. The owner's manual gives the schedule.",
       },
       {
         q: "Do gas tankless water heaters need special venting?",
-        a: "Gas tankless units can have specific venting requirements that depend on the equipment and installation — this gets confirmed as part of the installation assessment.",
+        a: "They need a vent that suits the unit. The vent from your old tank may not be right, so have it checked.",
       },
       {
-        q: "Can a traditional water heater be replaced with tankless?",
-        a: "Often, yes, but it requires evaluating available fuel source, electrical capacity, venting, and the installation location rather than assuming a direct swap.",
+        q: "Can I replace my tank with a tankless unit?",
+        a: "Often, yes. The gas supply, wiring, vent, and location need to be checked first.",
       },
       {
-        q: "What size tankless water heater do I need?",
-        a: "Sizing depends on simultaneous flow demand, incoming water temperature, and required temperature rise, confirmed against a specific unit's rated output during an assessment.",
-      },
-      {
-        q: "Can a tankless water heater be repaired?",
-        a: "Many tankless issues — including flow sensor, heat exchanger, and ignition-related problems — are repairable, depending on the specific unit and failure.",
-      },
-      {
-        q: "Why isn't my tankless water heater producing enough hot water?",
-        a: "Possible causes include demand exceeding the unit's rated capacity, scale buildup affecting the heat exchanger, or a sensor or component issue — a plumber can confirm the actual cause for a specific unit.",
+        q: "Why isn't my tankless water heater making enough hot water?",
+        a: "The home may be using more than the unit can heat. Mineral buildup or a failed sensor can also cause it. A plumber can find out which.",
       },
     ],
     relatedServiceSlugs: [
@@ -2132,62 +2141,71 @@ relatedServiceSlugs: [
     body: [
       {
         type: "p",
-        text: "A backflow preventer stops water from flowing backward into the clean water supply — a real risk in situations like irrigation systems, commercial fire suppression lines, or any connection where contaminated water could otherwise be drawn back into the system.",
+        text: "A backflow preventer keeps used or dirty water from flowing back into the clean water supply. You may need one where a water line connects to a system that holds chemicals or other hazards. In Mississippi, state law decides which connections need a device and which devices need a yearly test.",
       },
-      { type: "h2", text: "Backflow Prevention vs. Backflow Testing" },
+      { type: "h2", text: "Who Needs a Backflow Test in Mississippi?" },
       {
         type: "p",
-        text: "Backflow prevention is the protection provided by an appropriate device or assembly installed at the connection. Backflow testing evaluates whether an already-installed device is functioning correctly. Testing doesn't replace the need for an appropriately selected and properly maintained backflow preventer in the first place.",
-      },
-      { type: "h2", text: "Who May Need Backflow Testing" },
-      {
-        type: "list",
-        items: [
-          "Properties with irrigation systems connected to the water supply",
-          "Commercial properties with fire suppression systems",
-          "Businesses required by local code to have annual testing on file",
-        ],
-      },
-      { type: "h2", text: "Common Backflow Preventer Types" },
-      {
-        type: "p",
-        text: "Different situations call for different device types — which one applies depends on the specific connection, its hazard classification, and applicable local and water-system requirements, not a one-size-fits-all answer.",
+        text: "The law looks at how dangerous the connection is. Devices on high hazard connections must be tested at least once a year. Several common systems are exempt when they were professionally installed on a public water system:",
       },
       {
         type: "list",
         items: [
-          "RPZ (Reduced Pressure Zone assembly) — used where the applicable cross-connection requirements call for protection against a higher degree of contamination hazard",
-          "DCVA (Double Check Valve Assembly) — used for certain cross-connections where the applicable requirements call for this type of backflow protection",
-          "PVB (Pressure Vacuum Breaker) — commonly associated with certain irrigation applications, depending on the system configuration and applicable requirements",
+          "Lawn sprinklers that do not inject or store lawn chemicals and are not connected to wastewater",
+          "Fire sprinklers that hold only water, or a dry pipe, with no chemicals",
+          "Swimming pools",
         ],
       },
-      { type: "h2", text: "What Backflow Testing Involves" },
       {
         type: "p",
-        text: "A qualified tester evaluates the backflow prevention assembly to determine whether it's functioning as intended. The process can include identifying the device, checking its condition, performing the applicable test, and documenting the results.",
-      },
-      { type: "h2", text: "Signs a Backflow Preventer May Have Failed" },
-      {
-        type: "list",
-        items: [
-          "Water leaking from the device itself",
-          "Discolored or unusual-tasting water",
-          "Failing a required annual test",
-        ],
-      },
-      { type: "h2", text: "Testing vs. Repair" },
-      {
-        type: "p",
-        text: "Testing evaluates whether the device is functioning correctly and meeting the applicable testing requirements — often done specifically to satisfy an annual compliance requirement. Repair may be needed when testing reveals a problem.",
-      },
-      { type: "h2", text: "When Repair or Replacement May Be Needed" },
-      {
-        type: "p",
-        text: "A failed test, a leaking device, damaged components, corrosion or deterioration, or a device that's no longer functioning as required are all reasons repair may be needed. Replacement becomes the better option when repair isn't appropriate for the device's condition — not every failed test means a device needs to be replaced.",
+        text: "Sprinklers that inject or store lawn chemicals count as high hazard and are not exempt. If you have a letter from your water supplier, have it with you when you call.",
       },
       {
         type: "citation",
-        text: "For background on why cross-connection control matters for drinking water safety, see the",
+        text: "The exemptions and the yearly test are set out in",
+        url: "https://codes.findlaw.com/ms/title-41-public-health/ms-code-sect-41-26-14/",
+        source: "Mississippi Code § 41-26-14",
+      },
+      { type: "h2", text: "Who Can Do the Test?" },
+      {
+        type: "p",
+        text: "State law says the test must be done by a certified tester. Before you book, ask for the tester's name and proof of certification. Ask for a copy of the result too, because your water supplier may want it.",
+      },
+      { type: "h2", text: "What Happens if the Device Fails?" },
+      {
+        type: "p",
+        text: "A failed test does not always mean a new device. Often a worn part can be repaired. The law sets a time limit: 30 days from the first test for a high hazard device, and 90 days from the failure for a low hazard one. A repaired high hazard device must be tested again.",
+      },
+      { type: "h2", text: "Signs a Backflow Preventer Needs Attention" },
+      {
+        type: "list",
+        items: [
+          "Water leaks or sprays from the device",
+          "The device was damaged in a freeze",
+          "Parts are rusted or broken",
+          "It failed its last test, or you cannot find any test record",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your water suddenly looks or tastes different, call your water supplier first. That can have many causes.",
+      },
+      { type: "h2", text: "Common Types of Backflow Preventer" },
+      {
+        type: "list",
+        items: [
+          "RPZ (reduced pressure zone): used where the hazard is higher",
+          "DCVA (double check valve): used on some lower hazard connections",
+          "PVB (pressure vacuum breaker): often seen on sprinkler systems",
+        ],
+      },
+      {
+        type: "p",
+        text: "The right type depends on the connection and the rules that apply to it. Do not swap one type for another without checking.",
+      },
+      {
+        type: "citation",
+        text: "To learn why these connections matter, read",
         url: "https://www.epa.gov/system/files/documents/2021-12/ds-toolbox-fact-sheets_ccc.pdf",
         source: "EPA's cross-connection control fact sheet",
       },
@@ -2195,39 +2213,31 @@ relatedServiceSlugs: [
     faqs: [
       {
         q: "What is backflow, and why does it matter?",
-        a: "Backflow is water flowing backward into the clean water supply, which can draw in contaminants.",
+        a: "Backflow is water moving the wrong way, from a building or sprinkler system back into the clean supply. It can carry chemicals or germs with it.",
       },
       {
-        q: "What's the difference between backflow testing and repair?",
-        a: "Testing evaluates whether an already-installed device is functioning correctly. Repair addresses a problem the test reveals.",
-      },
-      {
-        q: "Who may need backflow testing?",
-        a: "Properties with irrigation systems, commercial fire suppression systems, and businesses required by local code to have testing on file.",
-      },
-      {
-        q: "What's the difference between the device types?",
-        a: "An RPZ is used where requirements call for protection against a higher contamination hazard; a DCVA is used for certain lower-hazard cross-connections; a PVB is commonly associated with certain irrigation applications. Which applies depends on the specific connection and applicable requirements.",
-      },
-      {
-        q: "What happens if a backflow preventer fails?",
-        a: "A device that fails the applicable test may not be providing the required backflow protection and may need repair or replacement, depending on the cause and condition.",
-      },
-      {
-        q: "Can a backflow preventer that fails testing be repaired?",
-        a: "Often, yes, depending on what's causing the failure and the device's overall condition — replacement is the better option when repair isn't appropriate.",
+        q: "Does my lawn sprinkler system need a backflow preventer in Mississippi?",
+        a: "Usually not under state law, if it was professionally installed on a public water system and does not use lawn chemicals or wastewater. Systems that inject or store lawn chemicals do need one. Ask your water supplier if you are not sure.",
       },
       {
         q: "How often does a backflow preventer need to be tested?",
-        a: "Testing frequency depends on the property, device, water utility, and applicable local requirements — some properties may be subject to annual testing requirements.",
+        a: "At least once a year for a high hazard device in Mississippi. For other devices, ask your water supplier what applies.",
+      },
+      {
+        q: "Who can test a backflow preventer?",
+        a: "A certified tester. Mississippi law requires it, so ask for proof before the visit.",
+      },
+      {
+        q: "Can a backflow preventer that fails its test be repaired?",
+        a: "Often, yes. It depends on which part failed and the condition of the device. A repaired high hazard device must be tested again.",
       },
       {
         q: "Does every home need a backflow preventer?",
-        a: "Requirements depend on the property, its connections, the hazards involved, and applicable local requirements — not every home needs one.",
+        a: "No. It depends on what is connected to the water line and how much risk it brings.",
       },
       {
-        q: "Is backflow testing required by law?",
-        a: "Requirements vary by property type, water utility, and local code — ask when you call and it'll be confirmed for your specific situation.",
+        q: "Can my water be shut off if I skip a required test?",
+        a: "Yes. State law lets the public water supplier stop service until a required device is installed or tested.",
       },
     ],
     relatedServiceSlugs: [
@@ -2248,86 +2258,91 @@ relatedServiceSlugs: [
     body: [
       {
         type: "p",
-        text: "Water quality problems show up in different ways — an off taste or smell, water that feels hard, sediment, or mineral buildup on fixtures over time. Filtration and treatment systems address these issues at the source, but the right system depends on what's actually causing the problem.",
+        text: "The right water filter depends on what is in your water, so test before you buy. A carbon filter can help with some tastes and smells, a sediment filter catches grit, and a softener treats hard water. A free basic water test is available, so ask for one when you call.",
       },
-      { type: "h2", text: "Common Water Quality Issues" },
+      { type: "h2", text: "Which Treatment Fits Which Problem?" },
       {
         type: "list",
         items: [
-          "Taste or odor — often addressed with a carbon-based filtration system",
-          "Hard water — typically addressed with a water softener",
-          "Sediment — can come from well water, disturbed plumbing, aging infrastructure, or other conditions depending on the water source and plumbing system",
-          "Well water specifically — can present different treatment considerations than municipal water, including sediment, minerals, and other water-quality concerns",
+          "Bad taste or smell: a carbon filter may help, once you know the cause",
+          "Grit or cloudy water: a sediment filter",
+          "White crust on taps, or soap that will not lather: a water softener",
+          "A certain chemical or germ: a lab test first, then a system made to remove it",
         ],
       },
-      { type: "h2", text: "What Water Filtration Can Address" },
       {
         type: "p",
-        text: "The right treatment depends on what's actually affecting the water. Carbon filtration may help with certain taste and odor issues, while sediment filtration targets suspended particles. Hardness is generally addressed with a water softener rather than a conventional filter. Where a specific contaminant is suspected, water testing can help determine what treatment is appropriate — not every water-quality problem should be treated with the same system.",
+        text: "No single system fixes everything. Some homes need more than one.",
       },
-      { type: "h2", text: "Water Testing and Treatment Selection" },
+      { type: "h2", text: "Why Test the Water First?" },
       {
         type: "p",
-        text: "Choosing a filtration or treatment system starts with understanding the water problem. Taste, odor, sediment, hardness, and other water-quality concerns can have different causes. Where the cause isn't clear, appropriate water testing can help identify what needs to be treated and prevent choosing a system that doesn't address the actual problem. A free basic water test is available, so ask for one when you call. Testing for a specific contaminant may need a certified lab.",
+        text: "Two homes can have the same smell for different reasons. One may have a worn water heater, and the other a supply problem. A test keeps you from paying for a filter that does not solve it. The free test is a basic one, so checking for a certain contaminant may need a certified lab.",
       },
-      { type: "h2", text: "Water Softener vs. Water Filter" },
       {
         type: "p",
-        text: "A water softener addresses hardness. A water filter addresses taste, odor, sediment, or specific contaminants. Some households need both.",
+        text: "On city water, start with your supplier's yearly report. Our guide shows you [how to read your water quality report](/blog/how-to-read-your-water-quality-report).",
       },
-      { type: "h2", text: "Whole-House vs. Point-of-Use Filtration" },
+      { type: "h2", text: "Whole-House Filter or a Filter at One Tap?" },
       {
         type: "p",
-        text: "A whole-house system treats all water entering the home. A point-of-use filter addresses one specific fixture.",
+        text: "A whole-house system treats all the water that comes in. A tap filter treats one place, such as the kitchen sink. If the problem is only in your drinking water, a tap filter may be enough. If it affects showers and laundry too, look at the whole house.",
       },
-      { type: "h2", text: "Water Filtration Installation" },
+      { type: "h2", text: "Water Softener or Water Filter?" },
       {
         type: "p",
-        text: "Installation depends on the type of treatment being installed, where the system needs to go, the available plumbing connections, whether it's a whole-house or point-of-use setup, and what access the system needs for ongoing maintenance.",
+        text: "They do different jobs. A softener removes the minerals that make water hard. A filter deals with taste, smell, grit, or certain contaminants.",
       },
-      { type: "h2", text: "Water Filtration Repair and Maintenance" },
+      { type: "h2", text: "What Does Installation Involve?" },
       {
         type: "p",
-        text: "Common issues include reduced water flow, leaks around the system, a clogged or loaded filter, and changes in system performance over time. Filter and media replacement is a normal part of upkeep — manufacturer requirements for a specific system are the most reliable guide for how often that's needed.",
+        text: "The plumber checks where the system will go, how it joins your pipes, and how you will reach it to change filters. Ask what the filters cost and how often they need changing. That is part of the real price.",
       },
-      { type: "h2", text: "Well Water Considerations" },
+      { type: "h2", text: "Water Filter Repair and Upkeep" },
       {
         type: "p",
-        text: "Well water can present different treatment considerations than municipal water, including sediment, minerals, and other water-quality concerns. The appropriate treatment depends on the characteristics of the specific water supply, and filtration isn't automatically a guarantee that an otherwise unsafe well water supply becomes safe to drink.",
+        text: "A clogged filter is a common reason for weak flow. Leaks around the housing and a return of the old taste are other signs. Follow the maker's schedule for new filters, because an old one can stop working without any clear sign.",
+      },
+      { type: "h2", text: "Do You Have a Private Well?" },
+      {
+        type: "p",
+        text: "No water company tests a private well for you, so testing is up to the owner. Have the water tested by a certified lab before you choose treatment. A filter does not always make unsafe well water safe to drink.",
+      },
+      {
+        type: "citation",
+        text: "For advice on wells and testing, see",
+        url: "https://www.epa.gov/privatewells/protect-your-homes-water",
+        source: "EPA's guide to protecting your home's water",
       },
     ],
     faqs: [
       {
         q: "Why does my water taste or smell bad?",
-        a: "Often addressed with carbon-based filtration, though the specific cause can vary.",
+        a: "It can come from the supply, your pipes, or your water heater. Check whether it is in the hot water, the cold water, or both. Then have the water tested before you buy a filter.",
       },
       {
         q: "What's the difference between a water softener and a water filter?",
-        a: "A softener addresses hardness; a filter addresses taste, odor, sediment, or contaminants.",
+        a: "A softener treats hard water. A filter treats taste, smell, grit, or certain contaminants.",
       },
       {
         q: "Do I need whole-house filtration or just a filter at the tap?",
-        a: "Depends on whether the issue affects the whole home or is isolated to one tap.",
+        a: "A tap filter may be enough if you only want better drinking water. Choose a whole-house system if the problem affects every tap.",
       },
       {
-        q: "Is water treatment different for well water vs. city water?",
-        a: "Often, yes — well water can have different mineral, sediment, or bacterial considerations than municipal water.",
+        q: "Is water treatment different for well water?",
+        a: "Yes. A private well is not tested by a water company, so it needs its own lab test. That result decides the treatment.",
       },
       {
-        q: "What does a whole-house water filter do?",
-        a: "It treats water entering the home so the selected treatment applies to multiple fixtures rather than only one tap. What it removes or reduces depends on the specific filtration technology.",
+        q: "Can a water filter fix hard water?",
+        a: "Not a standard one. Hard water is usually treated with a softener.",
       },
       {
-        q: "Can a water filter remove hard water?",
-        a: "A conventional water filter isn't the same as a water softener. Hardness is generally addressed with a water-softening system designed for that purpose.",
-      },
-      {
-        q: "How do I know what type of water treatment I need?",
-        a: "The appropriate system depends on the water-quality issue and, where necessary, testing or evaluation of the water source.",
+        q: "Is the water test really free?",
+        a: "Yes, the basic test is free. A lab test for a certain contaminant is separate and may have a cost.",
       },
       {
         q: "How often do water filters need to be replaced?",
-        a: "Replacement frequency varies by filter type, water quality, system design, and usage — the manufacturer's requirements for a specific system are the most reliable guide.",
+        a: "It depends on the filter, your water, and how much you use. Follow the maker's schedule.",
       },
     ],
     relatedServiceSlugs: ["repiping-tupelo-ms", "plumbing-repair-tupelo-ms"],
