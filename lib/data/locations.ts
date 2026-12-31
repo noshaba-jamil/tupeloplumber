@@ -735,8 +735,8 @@ export const locations: LocationPage[] = [
         a: "Often, yes. It depends on how the pipes branch and what they are made of. Ask whether the new section can be extended later.",
       },
       {
-        q: "Do you serve communities outside Pontotoc?",
-        a: "It depends on your exact address and the plumber's coverage. Give your road name when you call so it can be checked before a visit is arranged.",
+        q: "Do you serve Ecru, Algoma, and other places near Pontotoc?",
+        a: "Yes, Ecru and Algoma are covered. For other places nearby, give your road name when you call so coverage can be checked.",
       },
       {
         q: "Do you handle plumbing for businesses in Pontotoc?",
