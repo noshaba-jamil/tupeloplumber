@@ -2169,7 +2169,7 @@ relatedServiceSlugs: [
       { type: "h2", text: "Who Can Do the Test?" },
       {
         type: "p",
-        text: "State law says the test must be done by a certified tester. Before you book, ask for the tester's name and proof of certification. Ask for a copy of the result too, because your water supplier may want it.",
+        text: "State law says the test must be done by a certified tester. Before the test, ask to see proof of certification. Ask for a copy of the result too, because your water supplier may want it.",
       },
       { type: "h2", text: "What Happens if the Device Fails?" },
       {
