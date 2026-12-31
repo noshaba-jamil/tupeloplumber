@@ -24,6 +24,25 @@ export const metadata: Metadata = {
   ...socialMeta(pageTitle, description, "/contact"),
 };
 
+const nextSteps = [
+  {
+    title: "You call or send the form",
+    body: "Tell us what's happening and where you are.",
+  },
+  {
+    title: "We connect you with a local plumber",
+    body: "We review your request and pass your details to a local plumber who handles that kind of work.",
+  },
+  {
+    title: "The plumber contacts you",
+    body: "They talk through the problem with you and arrange the visit.",
+  },
+  {
+    title: "You agree on the job with the plumber",
+    body: "The plumber does the work and sets the price. Ask about the cost and how to pay before you approve anything.",
+  },
+];
+
 export default function ContactPage() {
   const breadcrumbItems = [{ label: "Home", href: "/" }, { label: "Contact" }];
 
@@ -45,6 +64,28 @@ export default function ContactPage() {
             services={services.map((s) => s.navLabel)}
             areas={["Tupelo", ...locations.map((l) => l.name)]}
           />
+
+          <section className="mt-10" aria-labelledby="what-happens-next">
+            <h2 id="what-happens-next" className="mb-4 font-display text-xl font-bold text-navy">
+              What Happens Next
+            </h2>
+            <ol className="space-y-4">
+              {nextSteps.map((step, i) => (
+                <li key={step.title} className="flex gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-navy text-sm font-bold text-white"
+                  >
+                    {i + 1}
+                  </span>
+                  <div>
+                    <h3 className="font-display font-bold text-navy">{step.title}</h3>
+                    <p className="text-sm text-ink/80">{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
         </div>
 
         <div>

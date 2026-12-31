@@ -532,6 +532,23 @@ relatedServiceSlugs: [
         type: "p",
         text: "A clogged or slow-draining sink, tub, shower, or toilet is one of the most common plumbing calls — and usually one of the more straightforward to fix.",
       },
+      { type: "h2", text: "Is It One Drain or Several?" },
+      {
+        type: "p",
+        text: "Before you call, check which drains are affected. It's the quickest clue to where the blockage is.",
+      },
+      {
+        type: "list",
+        items: [
+          "One fixture is slow and everything else drains normally: the clog is most likely in that fixture's trap or its own drain line",
+          "The sink, tub, and shower in one bathroom are all slow: the clog may be in the branch line they share",
+          "Drains in different parts of the house are slow, or flushing a toilet brings water up in a tub or floor drain: the main sewer line may be blocked. Stop running water and see [sewer line repair](/sewer-line-repair-tupelo-ms)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Not sure which one you have? This guide walks through a quick check: [is it a clog or a sewer line problem?](/blog/clog-or-sewer-line-problem)",
+      },
       { type: "h2", text: "Common Causes of a Clogged Drain" },
       {
         type: "list",
@@ -562,9 +579,21 @@ relatedServiceSlugs: [
         type: "p",
         text: "If the same drain keeps clogging despite being cleared, the cause is often buildup along the pipe itself — grease coating, mineral scale, or root intrusion — rather than a single blockage. Hydro jetting may be more appropriate for recurring buildup because it can clean along more of the pipe rather than clearing only one blockage point. For buildup caused by something other than coating or scale — a structural issue, for instance — a different diagnosis may be needed, which is where a sewer camera inspection comes in.",
       },
+      { type: "h2", text: "What to Tell the Plumber About Your Drain" },
       {
         type: "p",
-        text: "One fixture draining slowly is usually a localized blockage in that drain's own line. If several fixtures are slow or backing up at the same time, that's more likely to point toward the main sewer line rather than any single drain — see Sewer Line Repair for that distinction.",
+        text: "You don't need to know the cause. These details help the plumber work out where to start:",
+      },
+      {
+        type: "list",
+        items: [
+          "Which fixture is slow or blocked, and whether any others are affected",
+          "When it started, and whether it came on slowly or all at once",
+          "Whether the same drain has clogged before, and how it was cleared",
+          "Any gurgling, bad smell, or water coming up somewhere else",
+          "Anything that may have gone down the drain, such as grease, wipes, or a small object",
+          "Whether you've poured in a chemical drain cleaner. It can burn skin and eyes when the drain is opened, so always mention it",
+        ],
       },
       {
         type: "h2",
@@ -583,6 +612,10 @@ relatedServiceSlugs: [
       {
         q: "Do I need a plumber, or can I clear it myself?",
         a: "Many everyday clogs respond to a plunger. It's worth calling a plumber if the clog doesn't clear, keeps coming back, or water is backing up elsewhere.",
+      },
+      {
+        q: "Can I keep using water while a drain is backed up?",
+        a: "If only one fixture is blocked, stop using that one. If several drains are backing up, stop running water in the whole house, including the washing machine and dishwasher, because it can come back up through the lowest drain.",
       },
       {
         q: "What's the difference between drain cleaning and hydro jetting?",
